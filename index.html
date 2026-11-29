@@ -12,7 +12,13 @@
   header .inner { max-width: 720px; margin: 0 auto; padding: 24px 16px 16px; text-align: center; }
   h1 { font-size: 1.5rem; font-weight: 800; letter-spacing: -0.5px; margin-bottom: 6px; }
   .subtitle { color: #94a3b8; font-size: 0.88rem; font-weight: 400; }
+  .tabs { max-width: 720px; margin: 0 auto; display: flex; gap: 0; border-bottom: 1px solid #e2e8f0; background: #ffffff; }
+  .tabs button { flex: 1; border: none; background: transparent; color: #64748b; font-size: 0.9rem; font-weight: 600; padding: 14px; cursor: pointer; border-bottom: 2px solid transparent; transition: all 0.2s ease; }
+  .tabs button:hover { color: #2563eb; background: #f8fafc; }
+  .tabs button.active { color: #2563eb; border-bottom: 2px solid #2563eb; background: #f8fafc; }
   main { max-width: 720px; margin: 0 auto; padding: 24px 16px 80px; display: grid; gap: 14px; }
+  section { display: none; }
+  section.active { display: grid; gap: 14px; }
   .card { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 16px; padding: 20px; display: flex; flex-direction: column; gap: 10px; transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease; }
   .card:hover { transform: translateY(-4px); box-shadow: 0 20px 25px -5px rgba(0,0,0,0.08), 0 10px 10px -5px rgba(0,0,0,0.04); border-color: #cbd5e1; }
   .card .meta { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
@@ -30,7 +36,8 @@
   .read:hover { background: #1d4ed8; }
   .empty { text-align: center; color: #64748b; padding: 56px 16px; font-size: 0.95rem; border-radius: 16px; background: #ffffff; border: 1px dashed #cbd5e1; }
   .updated { text-align: center; font-size: 0.78rem; color: #94a3b8; margin-top: 8px; }
-  @media (max-width: 480px) { header .inner { padding: 20px 14px 14px; } h1 { font-size: 1.35rem; } main { padding: 20px 14px 72px; gap: 12px; } .card { padding: 16px; } }
+  .coming-soon { text-align: center; color: #64748b; padding: 56px 16px; font-size: 1rem; }
+  @media (max-width: 480px) { header .inner { padding: 20px 14px 14px; } h1 { font-size: 1.35rem; } main { padding: 20px 14px 72px; gap: 12px; } .card { padding: 16px; } .tabs button { padding: 12px; font-size: 0.85rem; } }
 </style>
 </head>
 <body>
@@ -40,8 +47,24 @@
     <div class="subtitle">Fresh AI news, updated every hour</div>
   </div>
 </header>
-<main id="news"></main>
-<p class="updated" id="updated"></p>
+<div class="tabs">
+  <button class="tab active" data-tab="news">News</button>
+  <button class="tab" data-tab="credits">Free Credits</button>
+  <button class="tab" data-tab="prices">Model Prices</button>
+</div>
+<main>
+  <section id="section-news" class="active">
+    <div id="news"></div>
+    <p class="updated" id="updated"></p>
+  </section>
+  <section id="section-credits">
+    <div id="credits"></div>
+    <p class="updated" id="credits-updated"></p>
+  </section>
+  <section id="section-prices">
+    <div class="coming-soon">Coming soon</div>
+  </section>
+</main>
 <script>
   (function () {
     var container = document.getElementById("news");
@@ -74,7 +97,7 @@
       return months[d.getUTCMonth()] + " " + d.getUTCDate() + ", " + d.getUTCFullYear();
     }
 
-    function render(items) {
+    function renderNews(items) {
       container.innerHTML = "";
       if (!items || items.length === 0) {
         container.innerHTML = '<div class="empty">No news available right now.</div>';
@@ -102,12 +125,61 @@
       updatedEl.textContent = "Updated " + now;
     }
 
+    function renderCredits(items) {
+      var credContainer = document.getElementById("credits");
+      var credUpdated = document.getElementById("credits-updated");
+      credContainer.innerHTML = "";
+      if (!items || items.length === 0) {
+        credContainer.innerHTML = '<div class="empty">No credits available right now.</div>';
+        credUpdated.textContent = "";
+        return;
+      }
+      items.forEach(function (item) {
+        var card = document.createElement("article");
+        card.className = "card";
+        var nameText = item.name ? escapeHtml(item.name) : "Untitled";
+        var amountText = item.amount ? escapeHtml(item.amount) : "";
+        var link = item.link ? escapeHtml(item.link) : "#";
+        card.innerHTML =
+          '<div class="meta"></div>' +
+          '<h2>' + nameText + '</h2>' +
+          (amountText ? '<p>' + amountText + '</p>' : "") +
+          '<div class="actions"><a href="' + link + '" class="read" target="_blank" rel="noopener noreferrer">Get it</a></div>';
+        credContainer.appendChild(card);
+      });
+      var now = new Date().toLocaleString();
+      credUpdated.textContent = "Updated " + now;
+    }
+
+    function showTab(tabName) {
+      document.querySelectorAll(".tab").forEach(function (btn) {
+        btn.classList.toggle("active", btn.getAttribute("data-tab") === tabName);
+      });
+      document.querySelectorAll("section").forEach(function (sec) {
+        sec.classList.toggle("active", sec.getAttribute("id") === "section-" + tabName);
+      });
+    }
+
+    document.querySelectorAll(".tab").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        showTab(btn.getAttribute("data-tab"));
+      });
+    });
+
     fetch("news.json")
       .then(function (res) { return res.json(); })
-      .then(render)
+      .then(renderNews)
       .catch(function () {
         container.innerHTML = '<div class="empty">Unable to load news at the moment.</div>';
         updatedEl.textContent = "";
+      });
+
+    fetch("credits.json")
+      .then(function (res) { return res.json(); })
+      .then(renderCredits)
+      .catch(function () {
+        document.getElementById("credits").innerHTML = '<div class="empty">Unable to load credits at the moment.</div>';
+        document.getElementById("credits-updated").textContent = "";
       });
   })();
 </script>

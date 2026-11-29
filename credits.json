@@ -1,0 +1,27 @@
+[
+  {
+    "name": "NotebookLM",
+    "amount": "Free with Google account",
+    "link": "https://notebooklm.google.com/"
+  },
+  {
+    "name": "Gamma",
+    "amount": "400 one-time AI credits at signup",
+    "link": "https://gamma.app/"
+  },
+  {
+    "name": "Napkin AI",
+    "amount": "500 credits per week",
+    "link": "https://napkin.ai/"
+  },
+  {
+    "name": "Perplexity",
+    "amount": "Free: 3 Pro searches per day",
+    "link": "https://www.perplexity.ai/"
+  },
+  {
+    "name": "DeepSeek Chat",
+    "amount": "Free",
+    "link": "https://chat.deepseek.com/"
+  }
+]
