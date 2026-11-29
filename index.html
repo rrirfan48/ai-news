@@ -28,6 +28,11 @@
   .badge.deepmind { background: #4285f4; }
   .badge.huggingface { background: #f9c746; color: #111827; }
   .badge.mistral { background: #ef4444; }
+  .badge.notebooklm { background: #4285f4; }
+  .badge.gamma { background: #7c3aed; }
+  .badge.napkin { background: #f97316; }
+  .badge.perplexity { background: #0f172a; }
+  .badge.deepseekchat { background: #2563eb; }
   .time { font-size: 0.72rem; color: #64748b; font-weight: 600; margin-left: auto; white-space: nowrap; }
   .card h2 { font-size: 1.06rem; font-weight: 700; color: #0f172a; line-height: 1.35; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
   .card p { color: #475569; font-size: 0.9rem; line-height: 1.5; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
@@ -89,6 +94,18 @@
       return map[key] || "";
     }
 
+    function creditsBadgeClass(name) {
+      var key = String(name || "").toLowerCase().replace(/\s+/g, "");
+      var map = {
+        notebooklm: "notebooklm",
+        gamma: "gamma",
+        napkin: "napkin",
+        perplexity: "perplexity",
+        deepseekchat: "deepseekchat",
+      };
+      return map[key] || "";
+    }
+
     function formatDate(iso) {
       if (!iso) return "";
       var d = new Date(iso);
@@ -140,11 +157,12 @@
         var nameText = item.name ? escapeHtml(item.name) : "Untitled";
         var amountText = item.amount ? escapeHtml(item.amount) : "";
         var link = item.link ? escapeHtml(item.link) : "#";
+        var bc = creditsBadgeClass(item.name);
+        var badgeHtml = bc ? '<span class="badge ' + bc + '">' + nameText + '</span>' : "";
         card.innerHTML =
-          '<div class="meta"></div>' +
-          '<h2>' + nameText + '</h2>' +
-          (amountText ? '<p>' + amountText + '</p>' : "") +
-          '<div class="actions"><a href="' + link + '" class="read" target="_blank" rel="noopener noreferrer">Get it</a></div>';
+          '<div class="meta">' + badgeHtml + '<span class="time">Verified Nov 29, 2026</span></div>' +
+          '<h2>' + amountText + '</h2>' +
+          '<div class="actions"><a href="' + link + '" class="read" target="_blank" rel="noopener noreferrer">Visit</a></div>';
         credContainer.appendChild(card);
       });
       var now = new Date().toLocaleString();
