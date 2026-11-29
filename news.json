@@ -1,37 +1,72 @@
 [
   {
-    "title": "Introducing GPT-4o",
-    "summary": "OpenAI's new flagship model that can reason across audio, vision, and text in real time.",
-    "link": "https://openai.com/index/hello-gpt-4o/",
-    "source": "OpenAI",
-    "time": "2024-05-13T17:00:00Z"
-  },
-  {
-    "title": "Claude 3 Model Family",
-    "summary": "Anthropic introduces Claude 3 Opus, Sonnet, and Haiku, setting new industry benchmarks.",
-    "link": "https://www.anthropic.com/news/clause-3-family",
-    "source": "Anthropic",
-    "time": "2024-03-04T16:00:00Z"
-  },
-  {
-    "title": "Gemini 1.5 Pro",
-    "summary": "Google DeepMind's next-generation model with a breakthrough long context window.",
-    "link": "https://deepmind.google/discover/blog/gemini-1-5-pro/",
-    "source": "Google DeepMind",
-    "time": "2024-02-15T15:00:00Z"
-  },
-  {
-    "title": "Hugging Face Transformers Updates",
-    "summary": "New releases and community models for state-of-the-art machine learning on Hugging Face.",
-    "link": "https://huggingface.co/blog",
+    "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
+    "link": "https://huggingface.co/blog/video-trainium3",
+    "summary": "",
     "source": "Hugging Face",
-    "time": "2024-04-01T12:00:00Z"
+    "time": "2026-11-27T00:00:00Z"
   },
   {
-    "title": "Mistral Large",
-    "summary": "Mistral AI's flagship large language model with strong reasoning and multilingual capabilities.",
-    "link": "https://mistral.ai/news/mistral-large/",
-    "source": "Mistral",
-    "time": "2024-02-26T14:00:00Z"
+    "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
+    "link": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
+    "summary": "",
+    "source": "Hugging Face",
+    "time": "2026-11-26T11:37:17Z"
+  },
+  {
+    "title": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
+    "link": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
+    "summary": "",
+    "source": "Hugging Face",
+    "time": "2026-11-26T05:05:36Z"
+  },
+  {
+    "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
+    "link": "https://huggingface.co/blog/training-swarms",
+    "summary": "",
+    "source": "Hugging Face",
+    "time": "2026-11-26T00:00:00Z"
+  },
+  {
+    "title": "Where scientists draw the line on AI agents",
+    "link": "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents",
+    "summary": "",
+    "source": "Hugging Face",
+    "time": "2026-11-25T18:52:55Z"
+  },
+  {
+    "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
+    "link": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
+    "summary": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
+    "source": "OpenAI",
+    "time": "2026-11-24T13:00:00Z"
+  },
+  {
+    "title": "Searching for distant planets with Astra",
+    "link": "https://openai.com/index/searching-for-distant-planets-with-astra",
+    "summary": "See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes.",
+    "source": "OpenAI",
+    "time": "2026-11-24T11:00:00Z"
+  },
+  {
+    "title": "How Intentful uses dots to make more time for growth",
+    "link": "https://openai.com/business/customer-stories/intentful-dots",
+    "summary": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
+    "source": "OpenAI",
+    "time": "2026-11-24T00:00:00Z"
+  },
+  {
+    "title": "How iFood scales coding agents across 15,000 repositories",
+    "link": "https://openai.com/business/customer-stories/ifood",
+    "summary": "",
+    "source": "OpenAI",
+    "time": "2026-11-24T00:00:00Z"
+  },
+  {
+    "title": "Clay helps sales teams win with Codex and ChatGPT",
+    "link": "https://openai.com/business/customer-stories/clay-plugins-openai",
+    "summary": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
+    "source": "OpenAI",
+    "time": "2026-11-24T00:00:00Z"
   }
 ]
