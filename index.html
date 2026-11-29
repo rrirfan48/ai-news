@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RR AI News</title>
+<meta name="description" content="Fresh AI news, updated every hour">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background: #f5f7fa; color: #111; line-height: 1.5; }
+  header { padding: 40px 16px 16px; text-align: center; background: #ffffff; border-bottom: 1px solid #e5e7eb; position: sticky; top: 0; z-index: 10; }
+  h1 { font-size: 1.75rem; font-weight: 700; letter-spacing: -0.5px; }
+  .subtitle { color: #6b7280; font-size: 0.95rem; margin-top: 4px; }
+  main { max-width: 720px; margin: 0 auto; padding: 24px 16px 64px; display: grid; gap: 16px; }
+  .card { background: #ffffff; border: 1px solid #e5e7eb; border-radius: 12px; padding: 16px; display: flex; flex-direction: column; gap: 8px; }
+  .card .meta { display: flex; align-items: baseline; gap: 8px; font-size: 0.78rem; color: #6b7280; }
+  .card .source { font-weight: 600; text-transform: uppercase; letter-spacing: 0.4px; font-size: 0.72rem; }
+  .card h2 { font-size: 1.05rem; font-weight: 600; color: #111827; line-height: 1.35; }
+  .card p { color: #374151; font-size: 0.92rem; }
+  .card a { color: #2563eb; text-decoration: none; font-size: 0.88rem; font-weight: 600; margin-top: 4px; }
+  .card a:hover { text-decoration: underline; }
+  .empty { text-align: center; color: #6b7280; padding: 48px 16px; font-size: 0.95rem; }
+  .updated { text-align: center; font-size: 0.8rem; color: #9ca3af; margin-top: 8px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>RR AI News</h1>
+  <div class="subtitle">Fresh AI news, updated every hour</div>
+</header>
+<main id="news"></main>
+<p class="updated" id="updated"></p>
+<script>
+  (function () {
+    var container = document.getElementById("news");
+    var updatedEl = document.getElementById("updated");
+
+    function escapeHtml(text) {
+      if (!text) return "";
+      var div = document.createElement("div");
+      div.textContent = text;
+      return div.innerHTML;
+    }
+
+    function render(items) {
+      container.innerHTML = "";
+      if (!items || items.length === 0) {
+        container.innerHTML = '<div class="empty">No news available right now.</div>';
+        updatedEl.textContent = "";
+        return;
+      }
+      items.forEach(function (item) {
+        var card = document.createElement("article");
+        card.className = "card";
+        var timeText = item.time ? escapeHtml(item.time) : "";
+        var sourceText = item.source ? escapeHtml(item.source) : "Unknown";
+        var titleText = item.title ? escapeHtml(item.title) : "Untitled";
+        var summaryText = item.summary ? escapeHtml(item.summary) : "";
+        var link = item.link ? escapeHtml(item.link) : "#";
+        card.innerHTML =
+          '<div class="meta"><span class="source">' + sourceText + '</span><span class="time">' + timeText + '</span></div>' +
+          '<h2>' + titleText + '</h2>' +
+          (summaryText ? '<p>' + summaryText + '</p>' : "") +
+          '<a href="' + link + '" target="_blank" rel="noopener noreferrer">Read</a>';
+        container.appendChild(card);
+      });
+      var now = new Date().toLocaleString();
+      updatedEl.textContent = "Updated " + now;
+    }
+
+    fetch("news.json")
+      .then(function (res) { return res.json(); })
+      .then(render)
+      .catch(function () {
+        container.innerHTML = '<div class="empty">Unable to load news at the moment.</div>';
+        updatedEl.textContent = "";
+      });
+  })();
+</script>
+</body>
+</html>

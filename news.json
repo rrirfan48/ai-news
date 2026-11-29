@@ -1,0 +1,37 @@
+[
+  {
+    "title": "Introducing GPT-4o",
+    "summary": "OpenAI's new flagship model that can reason across audio, vision, and text in real time.",
+    "link": "https://openai.com/index/hello-gpt-4o/",
+    "source": "OpenAI",
+    "time": "2024-05-13T17:00:00Z"
+  },
+  {
+    "title": "Claude 3 Model Family",
+    "summary": "Anthropic introduces Claude 3 Opus, Sonnet, and Haiku, setting new industry benchmarks.",
+    "link": "https://www.anthropic.com/news/clause-3-family",
+    "source": "Anthropic",
+    "time": "2024-03-04T16:00:00Z"
+  },
+  {
+    "title": "Gemini 1.5 Pro",
+    "summary": "Google DeepMind's next-generation model with a breakthrough long context window.",
+    "link": "https://deepmind.google/discover/blog/gemini-1-5-pro/",
+    "source": "Google DeepMind",
+    "time": "2024-02-15T15:00:00Z"
+  },
+  {
+    "title": "Hugging Face Transformers Updates",
+    "summary": "New releases and community models for state-of-the-art machine learning on Hugging Face.",
+    "link": "https://huggingface.co/blog",
+    "source": "Hugging Face",
+    "time": "2024-04-01T12:00:00Z"
+  },
+  {
+    "title": "Mistral Large",
+    "summary": "Mistral AI's flagship large language model with strong reasoning and multilingual capabilities.",
+    "link": "https://mistral.ai/news/mistral-large/",
+    "source": "Mistral",
+    "time": "2024-02-26T14:00:00Z"
+  }
+]
