@@ -7,26 +7,38 @@
 <meta name="description" content="Fresh AI news, updated every hour">
 <style>
   * { box-sizing: border-box; margin: 0; padding: 0; }
-  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background: #f5f7fa; color: #111; line-height: 1.5; }
-  header { padding: 40px 16px 16px; text-align: center; background: #ffffff; border-bottom: 1px solid #e5e7eb; position: sticky; top: 0; z-index: 10; }
-  h1 { font-size: 1.75rem; font-weight: 700; letter-spacing: -0.5px; }
-  .subtitle { color: #6b7280; font-size: 0.95rem; margin-top: 4px; }
-  main { max-width: 720px; margin: 0 auto; padding: 24px 16px 64px; display: grid; gap: 16px; }
-  .card { background: #ffffff; border: 1px solid #e5e7eb; border-radius: 12px; padding: 16px; display: flex; flex-direction: column; gap: 8px; }
-  .card .meta { display: flex; align-items: baseline; gap: 8px; font-size: 0.78rem; color: #6b7280; }
-  .card .source { font-weight: 600; text-transform: uppercase; letter-spacing: 0.4px; font-size: 0.72rem; }
-  .card h2 { font-size: 1.05rem; font-weight: 600; color: #111827; line-height: 1.35; }
-  .card p { color: #374151; font-size: 0.92rem; }
-  .card a { color: #2563eb; text-decoration: none; font-size: 0.88rem; font-weight: 600; margin-top: 4px; }
-  .card a:hover { text-decoration: underline; }
-  .empty { text-align: center; color: #6b7280; padding: 48px 16px; font-size: 0.95rem; }
-  .updated { text-align: center; font-size: 0.8rem; color: #9ca3af; margin-top: 8px; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; background: #f3f4f6; color: #111827; line-height: 1.5; -webkit-font-smoothing: antialiased; }
+  header { background: #0f172a; color: #ffffff; position: sticky; top: 0; z-index: 20; border-bottom: 1px solid rgba(255,255,255,0.06); }
+  header .inner { max-width: 720px; margin: 0 auto; padding: 24px 16px 16px; text-align: center; }
+  h1 { font-size: 1.5rem; font-weight: 800; letter-spacing: -0.5px; margin-bottom: 6px; }
+  .subtitle { color: #94a3b8; font-size: 0.88rem; font-weight: 400; }
+  main { max-width: 720px; margin: 0 auto; padding: 24px 16px 80px; display: grid; gap: 14px; }
+  .card { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 16px; padding: 20px; display: flex; flex-direction: column; gap: 10px; transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease; }
+  .card:hover { transform: translateY(-4px); box-shadow: 0 20px 25px -5px rgba(0,0,0,0.08), 0 10px 10px -5px rgba(0,0,0,0.04); border-color: #cbd5e1; }
+  .card .meta { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+  .badge { display: inline-flex; align-items: center; font-size: 0.7rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.5px; padding: 4px 10px; border-radius: 999px; color: #ffffff; white-space: nowrap; }
+  .badge.openai { background: #00a67a; }
+  .badge.anthropic { background: #d9730d; }
+  .badge.deepmind { background: #4285f4; }
+  .badge.huggingface { background: #f9c746; color: #111827; }
+  .badge.mistral { background: #ef4444; }
+  .time { font-size: 0.72rem; color: #64748b; font-weight: 600; margin-left: auto; white-space: nowrap; }
+  .card h2 { font-size: 1.06rem; font-weight: 700; color: #0f172a; line-height: 1.35; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  .card p { color: #475569; font-size: 0.9rem; line-height: 1.5; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  .card .actions { margin-top: 6px; display: flex; justify-content: flex-end; }
+  .read { display: inline-flex; align-items: center; background: #2563eb; color: #ffffff; font-size: 0.82rem; font-weight: 700; text-decoration: none; border-radius: 999px; padding: 7px 16px; white-space: nowrap; transition: background 0.2s ease; }
+  .read:hover { background: #1d4ed8; }
+  .empty { text-align: center; color: #64748b; padding: 56px 16px; font-size: 0.95rem; border-radius: 16px; background: #ffffff; border: 1px dashed #cbd5e1; }
+  .updated { text-align: center; font-size: 0.78rem; color: #94a3b8; margin-top: 8px; }
+  @media (max-width: 480px) { header .inner { padding: 20px 14px 14px; } h1 { font-size: 1.35rem; } main { padding: 20px 14px 72px; gap: 12px; } .card { padding: 16px; } }
 </style>
 </head>
 <body>
 <header>
-  <h1>RR AI News</h1>
-  <div class="subtitle">Fresh AI news, updated every hour</div>
+  <div class="inner">
+    <h1>RR AI News</h1>
+    <div class="subtitle">Fresh AI news, updated every hour</div>
+  </div>
 </header>
 <main id="news"></main>
 <p class="updated" id="updated"></p>
@@ -42,6 +54,27 @@
       return div.innerHTML;
     }
 
+    function badgeClass(source) {
+      var key = String(source || "").toLowerCase().replace(/\s+/g, "");
+      var map = {
+        openai: "openai",
+        anthropic: "anthropic",
+        googleg deepmind: "deepmind",
+        googlegdeepmind: "deepmind",
+        huggingface: "huggingface",
+        mistral: "mistral",
+      };
+      return map[key] || "";
+    }
+
+    function formatDate(iso) {
+      if (!iso) return "";
+      var d = new Date(iso);
+      if (isNaN(d.getTime())) return "";
+      var months = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+      return months[d.getUTCMonth()] + " " + d.getUTCDate() + ", " + d.getUTCFullYear();
+    }
+
     function render(items) {
       container.innerHTML = "";
       if (!items || items.length === 0) {
@@ -52,16 +85,18 @@
       items.forEach(function (item) {
         var card = document.createElement("article");
         card.className = "card";
-        var timeText = item.time ? escapeHtml(item.time) : "";
         var sourceText = item.source ? escapeHtml(item.source) : "Unknown";
         var titleText = item.title ? escapeHtml(item.title) : "Untitled";
         var summaryText = item.summary ? escapeHtml(item.summary) : "";
         var link = item.link ? escapeHtml(item.link) : "#";
+        var timeText = item.time ? formatDate(item.time) : "";
+        var bc = badgeClass(item.source);
+        var badgeHtml = bc ? '<span class="badge ' + bc + '">' + escapeHtml(item.source) + '</span>' : "";
         card.innerHTML =
-          '<div class="meta"><span class="source">' + sourceText + '</span><span class="time">' + timeText + '</span></div>' +
+          '<div class="meta">' + badgeHtml + '<span class="time">' + timeText + '</span></div>' +
           '<h2>' + titleText + '</h2>' +
           (summaryText ? '<p>' + summaryText + '</p>' : "") +
-          '<a href="' + link + '" target="_blank" rel="noopener noreferrer">Read</a>';
+          '<div class="actions"><a href="' + link + '" class="read" target="_blank" rel="noopener noreferrer">Read</a></div>';
         container.appendChild(card);
       });
       var now = new Date().toLocaleString();
