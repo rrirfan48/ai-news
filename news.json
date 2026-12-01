@@ -1,10 +1,143 @@
 [
   {
-    "title": "Citing safety concerns, Anthropic delays its next Claude model - Mashable",
-    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMzVNQlBGWjZTOHhxdHlZdnJxTjRaeWVjOGg4cWxyS3oxbGNiRlNpQmV4Z1lROWw0NmlIbUUxV1BOM3V1ZFNiZjRUVXFVRVVFazJKeTZSVFV0cXdBT3hiMzVObWdkTTF0UkFvNFF6anFqREpSUm1XV0FiSDZUSFFORWduT2wyNnJybW5BYUNLTmU3QTJL?oc=5",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxNMzVNQlBGWjZTOHhxdHlZdnJxTjRaeWVjOGg4cWxyS3oxbGNiRlNpQmV4Z1lROWw0NmlIbUUxV1BOM3V1ZFNiZjRUVXFVRVVFazJKeTZSVFV0cXdBT3hiMzVObWdkTTF0UkFvNFF6anFqREpSUm1XV0FiSDZUSFFORWduT2wyNnJybW5BYUNLTmU3QTJL?oc=5\" target=\"_blank\">Citing safety concerns, Ant",
+    "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
+    "link": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
+    "summary": "Amazon EC2 P7 UltraServers and instances powered by the NVIDIA Vera Rubin platform, including Vera Rubin NVL72 systems, are now generally available, expanding AWS customers’ access to accelerated computing for model training, inference and agentic AI. The new EC2 P7 UltraServers and instances give c",
+    "source": "NVIDIA",
+    "time": "2026-12-01T18:00:22Z"
+  },
+  {
+    "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
+    "link": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+    "summary": "AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers.",
+    "source": "TechCrunch AI",
+    "time": "2026-12-01T17:45:00Z"
+  },
+  {
+    "title": "US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court",
+    "link": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/",
+    "summary": "Even after the judge called him out, the lawyer continued using AI to answer questions for the rest of the hearing.",
+    "source": "TechCrunch AI",
+    "time": "2026-12-01T17:15:52Z"
+  },
+  {
+    "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+    "link": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+    "summary": "",
+    "source": "Google DeepMind",
+    "time": "2026-12-01T17:01:46Z"
+  },
+  {
+    "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+    "link": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+    "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
+    "source": "Google DeepMind",
+    "time": "2026-12-01T16:58:29Z"
+  },
+  {
+    "title": "OpenAI and AWS expand partnership at re:Invent",
+    "link": "https://openai.com/index/openai-aws-reinvent-2026",
+    "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+    "source": "OpenAI",
+    "time": "2026-12-01T16:30:00Z"
+  },
+  {
+    "title": "Google expands its tools for publishers as search traffic dries up",
+    "link": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/",
+    "summary": "Google is expanding its ‘Favorites’ feature and publisher profiles, while introducing more detailed analytics for AI Search traffic.",
+    "source": "TechCrunch AI",
+    "time": "2026-12-01T16:01:24Z"
+  },
+  {
+    "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+    "link": "https://huggingface.co/blog/allenai/dr-tulu2",
+    "summary": "",
+    "source": "Hugging Face",
+    "time": "2026-12-01T15:56:55Z"
+  },
+  {
+    "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+    "link": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+    "summary": "",
+    "source": "Hugging Face",
+    "time": "2026-12-01T15:50:26Z"
+  },
+  {
+    "title": "Huang defends China chip strategy, denies national security violations",
+    "link": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
+    "summary": "Nvidia CEO Jensen Huang defended selling AI chips to China in congressional testimony, denying export control violations and addressing his relationship with a suspected Chinese intelligence asset amid national security scrutiny.",
+    "source": "TechCrunch AI",
+    "time": "2026-12-01T15:10:22Z"
+  },
+  {
+    "title": "Building the next cognitive network",
+    "link": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
+    "summary": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s workloads are far more ambiguous and probabilisti",
+    "source": "MIT Tech Review",
+    "time": "2026-12-01T15:00:00Z"
+  },
+  {
+    "title": "FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome",
+    "link": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/",
+    "summary": "The startup offers a connected breath-testing device and app that provide users with at-home insights into how their gut responds to food, along with a clinical device used by healthcare professionals across the U.S.",
+    "source": "TechCrunch AI",
+    "time": "2026-12-01T14:00:00Z"
+  },
+  {
+    "title": "Securing the enterprise with AI detection and response",
+    "link": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
+    "summary": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which files, identities, ap",
+    "source": "MIT Tech Review",
+    "time": "2026-12-01T13:00:00Z"
+  },
+  {
+    "title": "Raising the stakes for enterprise networks with AI modernization",
+    "link": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
+    "summary": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tasks conducted by AI agents generate an estimated 450% more network traffic than t",
+    "source": "MIT Tech Review",
+    "time": "2026-12-01T12:00:00Z"
+  },
+  {
+    "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+    "link": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+    "summary": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers.&#160; The news, which comes after days of speculation among AI and security researchers about a “bombshell” breakthroug",
+    "source": "MIT Tech Review",
+    "time": "2026-12-01T10:25:16Z"
+  },
+  {
+    "title": "NVIDIA Advances Wireless Networks as Platforms for Physical AI",
+    "link": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/",
+    "summary": "Wireless networks are built to connect devices, but the same signals can also help them understand the physical world.  NVIDIA Aerial Sense, a new open source portfolio announced today, extracts information from 5G and in future 6G signals to detect, track and locate objects without dedicated radar ",
+    "source": "NVIDIA",
+    "time": "2026-12-01T10:00:52Z"
+  },
+  {
+    "title": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit",
+    "link": "https://blogs.nvidia.com/blog/geonemo-open-toolkit/",
+    "summary": "Satellite data helps communities detect wildfires, monitor crops and respond to disasters, but turning observations into actionable insights can take hours or days, delaying response and potentially putting lives at risk.  NVIDIA GeoNeMo is a new open toolkit that helps developers build geospatial f",
+    "source": "NVIDIA",
+    "time": "2026-12-01T10:00:47Z"
+  },
+  {
+    "title": "NVIDIA Expands Its Genesis Mission Work With New Fusion Technology to Advance Discovery of New Energy Sources",
+    "link": "https://blogs.nvidia.com/blog/genesis-mission-fusion-research/",
+    "summary": "Fusion could become a new source of abundant energy, but harnessing it requires scientists to understand and control some of the most extreme conditions on Earth. To accelerate the calculations behind fusion research, NVIDIA is introducing cuPlasma, a new NVIDIA CUDA-X library for simulating how pla",
+    "source": "NVIDIA",
+    "time": "2026-12-01T10:00:31Z"
+  },
+  {
+    "title": "Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research",
+    "link": "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/",
+    "summary": "NVIDIA and U.S. life sciences leaders are using AI to advance biomedical research, develop potential treatments and bring specialized care closer to patients.  Being showcased at GTC Washington, D.C., the projects connect biological data, scientific reasoning and laboratory experiments, and extend p",
+    "source": "NVIDIA",
+    "time": "2026-12-01T10:00:26Z"
+  },
+  {
+    "title": "US judge balks at lawyer using AI to answer questions in court - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMXF1ZWtzSm4ydkdXcmk3WG1jVkVJZmgzTl9nWDdLQ1A0T2pQenVkdlEwS19NZklVNVE0U1NpYWlZazJYejE5MDhDQTJXaWFZa0tXUFBpa0stbjNQb1pFMnJsRWx1d09kU25OTVJSaE5aQ0FnSWtNeDhUYThZRDJONDFYQV9xeEE1S04wTm84LTlkLTVuSU42SUVqdktmVVEydnh4OWVXWmpHQQ?oc=5",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMXF1ZWtzSm4ydkdXcmk3WG1jVkVJZmgzTl9nWDdLQ1A0T2pQenVkdlEwS19NZklVNVE0U1NpYWlZazJYejE5MDhDQTJXaWFZa0tXUFBpa0stbjNQb1pFMnJsRWx1d09kU25OTVJSaE5aQ0FnSWtNeDhUYThZRDJONDFYQV9xeEE1S04wTm84LTlkLTVuSU42SUVqdktmVVEydnh4OWVXWmpHQQ?oc=5\" target=\"_blan",
     "source": "Google News AI",
-    "time": "2026-12-01T02:41:02Z"
+    "time": "2026-11-30T23:59:00Z"
   },
   {
     "title": "State of Open Source on Hugging Face: Fall 2026",
@@ -14,11 +147,11 @@
     "time": "2026-11-30T22:15:02Z"
   },
   {
-    "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
-    "link": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
-    "summary": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.",
-    "source": "TechCrunch AI",
-    "time": "2026-11-30T21:17:40Z"
+    "title": "Advanced Micro Devices vs. NVIDIA: Which Artificial Intelligence Stock Is a Better Buy for 2027? - The Motley Fool",
+    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxORHIwM3Z4bjdqU1FfLUV4a2djM3U3TWhadXBfa2JBdm5ZRnAzRVFVSi16bHpBY1Vwc0VJWXVSNVNhbEtlblVKdXpSMnRMQzg3V2R4Rm1PMzh4dF85S21QZEExc1lTMEFEUlRwVzZ4VWJhYnBBMHhuTll2NEFRRGptaUpXYi0ybm9FWlNJRlRyOFEtWWRwNFd6RHRCek16OE9lemJnSDFxN09wN3VxcDI3QjVZMzVfY0NaVEN1bVVtSFA3MXlBMWZVWnRXM3VLMi1iMkstSWRNejEwYU9oV0RV?oc=5",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi3wFBVV95cUxORHIwM3Z4bjdqU1FfLUV4a2djM3U3TWhadXBfa2JBdm5ZRnAzRVFVSi16bHpBY1Vwc0VJWXVSNVNhbEtlblVKdXpSMnRMQzg3V2R4Rm1PMzh4dF85S21QZEExc1lTMEFEUlRwVzZ4VWJhYnBBMHhuTll2NEFRRGptaUpXYi0ybm9FWlNJRlRyOFEtWWRwNFd6RHRCek16OE9lemJnSDFxN09wN3VxcDI3QjVZMzVfY0NaVE",
+    "source": "Google News AI",
+    "time": "2026-11-30T20:28:34Z"
   },
   {
     "title": "Anthropic has found a theoretical way to crack advanced encryption - NPR",
@@ -28,23 +161,9 @@
     "time": "2026-11-30T20:10:35Z"
   },
   {
-    "title": "OpenAI’s latest model cracked a  historical mystery. That’s a warning for the future.",
-    "link": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
-    "summary": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.",
-    "source": "TechCrunch AI",
-    "time": "2026-11-30T20:09:28Z"
-  },
-  {
-    "title": "Anthropic, OpenAI CEOs Call for Reining in Advanced AI Systems - Bloomberg.com",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVi1aMGdUdWc2TE9WMGQ5VW5GMHVrQnpld1NTWk5zelBmZjV5T053MDkyWjAzZHpiU2UtVjFFSGRKVkVZdzhpSUVzbVhwUUZVWGZnVWxXRUxUTjBYeFE0TzFxYW5tQWRNRWp4c0hjdjlOVzdMNU9wa0NqRUZZbFZHdXpjVGZUbkdDemp6eTNmdnFrcG5hNXBCYUVfZ0RGRWFHcEtQaHRCekFka09ueFVfOVRB?oc=5",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxOVi1aMGdUdWc2TE9WMGQ5VW5GMHVrQnpld1NTWk5zelBmZjV5T053MDkyWjAzZHpiU2UtVjFFSGRKVkVZdzhpSUVzbVhwUUZVWGZnVWxXRUxUTjBYeFE0TzFxYW5tQWRNRWp4c0hjdjlOVzdMNU9wa0NqRUZZbFZHdXpjVGZUbkdDemp6eTNmdnFrcG5hNXBCYUVfZ0RGRWFHcEtQaHRCekFka09ueFVfOVRB?oc=5\" tar",
-    "source": "Google News AI",
-    "time": "2026-11-30T19:32:22Z"
-  },
-  {
     "title": "AI has helped crack the No. 1 problem in math. What now?",
     "link": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
-    "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. At a conference in the UK’s Houses of Parliament last week, Timothy Gowers, a mathematician at the University of Cambridge who won the Fields Medal (the most pres",
+    "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,&#160;sign up here. At a conference in the UK’s Houses of Parliament last week, Timothy Gowers, a mathematician at the University of Cambridge who won the Fields Medal (the most",
     "source": "MIT Tech Review",
     "time": "2026-11-30T18:19:07Z"
   },
@@ -61,41 +180,6 @@
     "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Varun_Antigravity_Hero_2784x156.max-600x600.format-webp.webp\">Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
     "source": "Google AI",
     "time": "2026-11-30T17:00:00Z"
-  },
-  {
-    "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
-    "link": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
-    "summary": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science.",
-    "source": "TechCrunch AI",
-    "time": "2026-11-30T17:00:00Z"
-  },
-  {
-    "title": "Google backtracks on controversial AI training policy",
-    "link": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
-    "summary": "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices.",
-    "source": "TechCrunch AI",
-    "time": "2026-11-30T16:44:41Z"
-  },
-  {
-    "title": "Here’s what you need to know about AI’s potential threat to encryption",
-    "link": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
-    "summary": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. A frontier lab is rumored to be sitting on a mathematical breakthrough that makes factoring large numbers far",
-    "source": "MIT Tech Review",
-    "time": "2026-11-30T16:40:30Z"
-  },
-  {
-    "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
-    "link": "https://huggingface.co/blog/allenai/olmicro",
-    "summary": "",
-    "source": "Hugging Face",
-    "time": "2026-11-30T16:17:39Z"
-  },
-  {
-    "title": "Nvidia tightens chip controls with new hires and tracking requirements",
-    "link": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
-    "summary": "\"We look forward to working with Congress and the Administration to combat smuggling and diversion,\" the company said.",
-    "source": "TechCrunch AI",
-    "time": "2026-11-30T16:15:45Z"
   },
   {
     "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
@@ -119,94 +203,10 @@
     "time": "2026-11-30T13:56:10Z"
   },
   {
-    "title": "Greater Zurich: A frontier lab for physical AI",
-    "link": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
-    "summary": "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense of touch. A robot can recognize a drinking glass in a split second, but knowing",
-    "source": "MIT Tech Review",
-    "time": "2026-11-30T13:00:00Z"
-  },
-  {
-    "title": "Edge AI in wonderland",
-    "link": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
-    "summary": "",
-    "source": "Hugging Face",
-    "time": "2026-11-30T11:16:32Z"
-  },
-  {
-    "title": "AI learns from us. How can we learn from AI?",
-    "link": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
-    "summary": "“Is data failing us?” That was the question AI reporter Grace Huckins set out to answer in their award-winning book proposal, which explored how AI was fundamentally changing science. The resulting book, The Prediction Revolution: AI and the Future of Science is coming out on December 3 in the US. I",
-    "source": "MIT Tech Review",
-    "time": "2026-11-30T10:00:00Z"
-  },
-  {
     "title": "Netomi unlocks the agentic web for the enterprise",
     "link": "https://openai.com/business/customer-stories/netomi-2026",
     "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
     "source": "OpenAI",
     "time": "2026-11-30T08:00:00Z"
-  },
-  {
-    "title": "People must remain in control of the future",
-    "link": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-    "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
-    "source": "OpenAI",
-    "time": "2026-11-30T00:00:00Z"
-  },
-  {
-    "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
-    "link": "https://openai.com/business/customer-stories/smart-biz-it-dots",
-    "summary": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
-    "source": "OpenAI",
-    "time": "2026-11-30T00:00:00Z"
-  },
-  {
-    "title": "AI labs sitting on ‘bombshell’ revelations that could cause global chaos, experts believe - The Guardian",
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdk5mQnJsSjlGQ1JxaHhFRWI2a0xYVTZQUEVQdWxpNWxFNUVRN1FFYXlhSkwxM2JDNzdQSXdwSTc1TlQzNE9IeV8zd1YzcVVhNXJVSUNTakFTRVNKdmI3M28yUFZmU3hTWXlZcG1SQU81dkdrWjNaRVA3ZEJPazVJQ19ZSlFsdzh2Q3J2LXNuZHNYZHFHWEQ4UFBnWlRzVTBnb2Zr?oc=5",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxPdk5mQnJsSjlGQ1JxaHhFRWI2a0xYVTZQUEVQdWxpNWxFNUVRN1FFYXlhSkwxM2JDNzdQSXdwSTc1TlQzNE9IeV8zd1YzcVVhNXJVSUNTakFTRVNKdmI3M28yUFZmU3hTWXlZcG1SQU81dkdrWjNaRVA3ZEJPazVJQ19ZSlFsdzh2Q3J2LXNuZHNYZHFHWEQ4UFBnWlRzVTBnb2Zr?oc=5\" target=\"_blank\">AI labs",
-    "source": "Google News AI",
-    "time": "2026-11-28T05:00:00Z"
-  },
-  {
-    "title": "Come for the Games, Stay for the Community With GeForce NOW",
-    "link": "https://blogs.nvidia.com/blog/geforce-now-thursday-community-war-thunder-reward/",
-    "summary": "Good games bring people together. This GFN Thursday, GeForce NOW is celebrating the members, creators and community moderators who turn every session into something worth sharing. From friendships formed in online lobbies to new worlds explored on everyday devices, GeForce NOW Ambassadors share thei",
-    "source": "NVIDIA",
-    "time": "2026-11-26T14:00:22Z"
-  },
-  {
-    "title": "AI is straining America’s open records systems",
-    "link": "https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/",
-    "summary": "In Panton, Vermont, population 660, town clerk Kyle Rowe did it all. He crafted budgets, paid vendors, handled property tax disputes, and served as the town’s zoning supervisor and presiding elections officer. During morning office hours at the town hall—a wood-frame structure built as a church in 1",
-    "source": "MIT Tech Review",
-    "time": "2026-11-25T10:00:00Z"
-  },
-  {
-    "title": "How Gemini is changing the game for Golden State's organization and fans.",
-    "link": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
-    "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Google_Gemini_1.max-600x600.format-webp.webp\">Google Gemini partners with Golden State to power fan experiences and business operations for the Warriors, Valkyries, and Chase Center. See the news.",
-    "source": "Google AI",
-    "time": "2026-11-24T16:00:00Z"
-  },
-  {
-    "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-    "link": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-    "summary": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
-    "source": "OpenAI",
-    "time": "2026-11-24T13:00:00Z"
-  },
-  {
-    "title": "Searching for distant planets with Astra",
-    "link": "https://openai.com/index/searching-for-distant-planets-with-astra",
-    "summary": "See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes.",
-    "source": "OpenAI",
-    "time": "2026-11-24T11:00:00Z"
-  },
-  {
-    "title": "Merry Making: Play, Build and Create With NVIDIA Technologies This Holiday Season",
-    "link": "https://blogs.nvidia.com/blog/nvidia-technologies-holidays-2026/",
-    "summary": "The elves don’t have to be the only ones busy in the workshop this holiday season. With the lights twinkling and the gift wrap out, it’s the perfect time to give someone — or yourself — a spark to take a hobby to the next level. For some, that means diving into a new game. [&#8230;]",
-    "source": "NVIDIA",
-    "time": "2026-11-23T17:00:08Z"
   }
 ]
