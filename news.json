@@ -1,24 +1,52 @@
 [
   {
+    "title": "Artificial intelligence fears and profits play yin-and-yang roles in California politics - Orange County Register",
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOeF9mUGRKRjJKVkZWdWIwZjdmMmI4YTRibmJUNEItYmxWUGVURVBEbVJIX3pEcE9DckhJTDlDSWs1UklQVU9VeGF1V0tfQkZSeXpTSm8tQWxYWVNoR0lsRWs4Z2VUOFJrSkVRUDY1dE00Y0FuekhJbFlNakNyR2g4YUFLZ1ZfckFNT1pqMVNHajAySEtJYUUwbGVCOEpCTlRZM1JZa3lVSERsNEljVHhENGFFQWVYN0ZrMUJ0NWVfQjNsTEsyR3c?oc=5",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxOeF9mUGRKRjJKVkZWdWIwZjdmMmI4YTRibmJUNEItYmxWUGVURVBEbVJIX3pEcE9DckhJTDlDSWs1UklQVU9VeGF1V0tfQkZSeXpTSm8tQWxYWVNoR0lsRWs4Z2VUOFJrSkVRUDY1dE00Y0FuekhJbFlNakNyR2g4YUFLZ1ZfckFNT1pqMVNHajAySEtJYUUwbGVCOEpCTlRZM1JZa3lVSERsNEljVHhENGFFQWVYN0ZrMU",
+    "source": "Google News AI",
+    "time": "2026-12-01T22:09:24Z"
+  },
+  {
+    "title": "SpaceX is planning to launch $19 billion of chips into space every year",
+    "link": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
+    "summary": "SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation.",
+    "source": "TechCrunch AI",
+    "time": "2026-12-01T21:31:12Z"
+  },
+  {
+    "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+    "link": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+    "summary": "Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the chatbot's privacy policy.",
+    "source": "TechCrunch AI",
+    "time": "2026-12-01T21:21:29Z"
+  },
+  {
+    "title": "There’s a lot of open-source robotics data all of a sudden",
+    "link": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
+    "summary": "One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots.",
+    "source": "TechCrunch AI",
+    "time": "2026-12-01T20:50:04Z"
+  },
+  {
+    "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
+    "link": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
+    "summary": "SpaceX will buy more than 13,000 Bloom fuel cells to power Starmind, but air pollution regulations could stymie the plans.",
+    "source": "TechCrunch AI",
+    "time": "2026-12-01T20:16:23Z"
+  },
+  {
+    "title": "Meta’s Muse Charm is officially on sale",
+    "link": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
+    "summary": "The social media giant's new line of AI wearables is officially on the market as one of this year's more expensive stocking stuffers.",
+    "source": "TechCrunch AI",
+    "time": "2026-12-01T20:11:18Z"
+  },
+  {
     "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
     "link": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
     "summary": "Amazon EC2 P7 UltraServers and instances powered by the NVIDIA Vera Rubin platform, including Vera Rubin NVL72 systems, are now generally available, expanding AWS customers’ access to accelerated computing for model training, inference and agentic AI. The new EC2 P7 UltraServers and instances give c",
     "source": "NVIDIA",
     "time": "2026-12-01T18:00:22Z"
-  },
-  {
-    "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
-    "link": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
-    "summary": "AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers.",
-    "source": "TechCrunch AI",
-    "time": "2026-12-01T17:45:00Z"
-  },
-  {
-    "title": "US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court",
-    "link": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/",
-    "summary": "Even after the judge called him out, the lawyer continued using AI to answer questions for the rest of the hearing.",
-    "source": "TechCrunch AI",
-    "time": "2026-12-01T17:15:52Z"
   },
   {
     "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
@@ -42,13 +70,6 @@
     "time": "2026-12-01T16:30:00Z"
   },
   {
-    "title": "Google expands its tools for publishers as search traffic dries up",
-    "link": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/",
-    "summary": "Google is expanding its ‘Favorites’ feature and publisher profiles, while introducing more detailed analytics for AI Search traffic.",
-    "source": "TechCrunch AI",
-    "time": "2026-12-01T16:01:24Z"
-  },
-  {
     "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
     "link": "https://huggingface.co/blog/allenai/dr-tulu2",
     "summary": "",
@@ -63,25 +84,11 @@
     "time": "2026-12-01T15:50:26Z"
   },
   {
-    "title": "Huang defends China chip strategy, denies national security violations",
-    "link": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
-    "summary": "Nvidia CEO Jensen Huang defended selling AI chips to China in congressional testimony, denying export control violations and addressing his relationship with a suspected Chinese intelligence asset amid national security scrutiny.",
-    "source": "TechCrunch AI",
-    "time": "2026-12-01T15:10:22Z"
-  },
-  {
     "title": "Building the next cognitive network",
     "link": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
     "summary": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s workloads are far more ambiguous and probabilisti",
     "source": "MIT Tech Review",
     "time": "2026-12-01T15:00:00Z"
-  },
-  {
-    "title": "FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome",
-    "link": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/",
-    "summary": "The startup offers a connected breath-testing device and app that provide users with at-home insights into how their gut responds to food, along with a clinical device used by healthcare professionals across the U.S.",
-    "source": "TechCrunch AI",
-    "time": "2026-12-01T14:00:00Z"
   },
   {
     "title": "Securing the enterprise with AI detection and response",
@@ -133,13 +140,6 @@
     "time": "2026-12-01T10:00:26Z"
   },
   {
-    "title": "US judge balks at lawyer using AI to answer questions in court - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMXF1ZWtzSm4ydkdXcmk3WG1jVkVJZmgzTl9nWDdLQ1A0T2pQenVkdlEwS19NZklVNVE0U1NpYWlZazJYejE5MDhDQTJXaWFZa0tXUFBpa0stbjNQb1pFMnJsRWx1d09kU25OTVJSaE5aQ0FnSWtNeDhUYThZRDJONDFYQV9xeEE1S04wTm84LTlkLTVuSU42SUVqdktmVVEydnh4OWVXWmpHQQ?oc=5",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMXF1ZWtzSm4ydkdXcmk3WG1jVkVJZmgzTl9nWDdLQ1A0T2pQenVkdlEwS19NZklVNVE0U1NpYWlZazJYejE5MDhDQTJXaWFZa0tXUFBpa0stbjNQb1pFMnJsRWx1d09kU25OTVJSaE5aQ0FnSWtNeDhUYThZRDJONDFYQV9xeEE1S04wTm84LTlkLTVuSU42SUVqdktmVVEydnh4OWVXWmpHQQ?oc=5\" target=\"_blan",
-    "source": "Google News AI",
-    "time": "2026-11-30T23:59:00Z"
-  },
-  {
     "title": "State of Open Source on Hugging Face: Fall 2026",
     "link": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
     "summary": "",
@@ -147,18 +147,11 @@
     "time": "2026-11-30T22:15:02Z"
   },
   {
-    "title": "Advanced Micro Devices vs. NVIDIA: Which Artificial Intelligence Stock Is a Better Buy for 2027? - The Motley Fool",
-    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxORHIwM3Z4bjdqU1FfLUV4a2djM3U3TWhadXBfa2JBdm5ZRnAzRVFVSi16bHpBY1Vwc0VJWXVSNVNhbEtlblVKdXpSMnRMQzg3V2R4Rm1PMzh4dF85S21QZEExc1lTMEFEUlRwVzZ4VWJhYnBBMHhuTll2NEFRRGptaUpXYi0ybm9FWlNJRlRyOFEtWWRwNFd6RHRCek16OE9lemJnSDFxN09wN3VxcDI3QjVZMzVfY0NaVEN1bVVtSFA3MXlBMWZVWnRXM3VLMi1iMkstSWRNejEwYU9oV0RV?oc=5",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi3wFBVV95cUxORHIwM3Z4bjdqU1FfLUV4a2djM3U3TWhadXBfa2JBdm5ZRnAzRVFVSi16bHpBY1Vwc0VJWXVSNVNhbEtlblVKdXpSMnRMQzg3V2R4Rm1PMzh4dF85S21QZEExc1lTMEFEUlRwVzZ4VWJhYnBBMHhuTll2NEFRRGptaUpXYi0ybm9FWlNJRlRyOFEtWWRwNFd6RHRCek16OE9lemJnSDFxN09wN3VxcDI3QjVZMzVfY0NaVE",
+    "title": "Trump Business Allies Are Barely Using ‘Super Intelligence’ Term In Official Capacity - Forbes",
+    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNZ05ZWWRsZVBVS2FkWm4wZXFnN3VSWXlrVDZ5ckIzOFFNMVVYdk9maF9pOXNzY21OUDRyOUkyT3hRaklDcmVOdnFyYlZzMmNjTk1MeklYODZkekdfZ0k1ZEM2NEFRbjl4RzNGX1NrMF8zMnk0djdhb2FMRkRyaXlnN2NXS21YRGFFMElUZGlabkhxTFpRV191LVdHY0x2UlZkaWFWZEpSRmVtSlI0dDlMaFhBRjc5TWtKeVFQak96YS1qamZXQVpMaWJuX25PanZaNUxVRWVWLU9VNDJac1F0dWhMRFdBMW5j?oc=5",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi6AFBVV95cUxNZ05ZWWRsZVBVS2FkWm4wZXFnN3VSWXlrVDZ5ckIzOFFNMVVYdk9maF9pOXNzY21OUDRyOUkyT3hRaklDcmVOdnFyYlZzMmNjTk1MeklYODZkekdfZ0k1ZEM2NEFRbjl4RzNGX1NrMF8zMnk0djdhb2FMRkRyaXlnN2NXS21YRGFFMElUZGlabkhxTFpRV191LVdHY0x2UlZkaWFWZEpSRmVtSlI0dDlMaFhBRjc5TWtKeV",
     "source": "Google News AI",
-    "time": "2026-11-30T20:28:34Z"
-  },
-  {
-    "title": "Anthropic has found a theoretical way to crack advanced encryption - NPR",
-    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNOEZ3UXo2MFdMQU5Ddk9LNlpSQmhmdHBCcndWSUtiaFhyWEN2bU9odlR1Vk5SblhwdnFFQnFLd3l5amlJbFFOZko1V1M2U0diRUl3Z3F2Q1Jkb3g4ZE0xMzBCTzNnaVhmemZQSENNX3ZVRkg4anRFMXhUb2NuZWFHZ0NRZ1NPZnA2Um9QTDd3?oc=5",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxNOEZ3UXo2MFdMQU5Ddk9LNlpSQmhmdHBCcndWSUtiaFhyWEN2bU9odlR1Vk5SblhwdnFFQnFLd3l5amlJbFFOZko1V1M2U0diRUl3Z3F2Q1Jkb3g4ZE0xMzBCTzNnaVhmemZQSENNX3ZVRkg4anRFMXhUb2NuZWFHZ0NRZ1NPZnA2Um9QTDd3?oc=5\" target=\"_blank\">Anthropic has found a theoretical w",
-    "source": "Google News AI",
-    "time": "2026-11-30T20:10:35Z"
+    "time": "2026-11-30T21:04:19Z"
   },
   {
     "title": "AI has helped crack the No. 1 problem in math. What now?",
@@ -201,6 +194,13 @@
     "summary": "",
     "source": "Hugging Face",
     "time": "2026-11-30T13:56:10Z"
+  },
+  {
+    "title": "Opinion | What’s in a name? Trump wants everyone to stop calling AI artificial intelligence - Poynter",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQkR0dmw3WjJjb19GeEVwc3dISWN3RjI1QnYyY2w5M2x5aFF1OVJhdVZhWHMtb3VVVmh2cnZLMHJOU1ZqUDNCWDNNblRjdnQ2b042VTRqalJsVElYTTc4RlZvY19kNl9NdXVOS25DOENpMndCLXV2a2F4eVJVR0tET19WODhQbjlvTUY0UkRveFhWd29I?oc=5",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxPQkR0dmw3WjJjb19GeEVwc3dISWN3RjI1QnYyY2w5M2x5aFF1OVJhdVZhWHMtb3VVVmh2cnZLMHJOU1ZqUDNCWDNNblRjdnQ2b042VTRqalJsVElYTTc4RlZvY19kNl9NdXVOS25DOENpMndCLXV2a2F4eVJVR0tET19WODhQbjlvTUY0UkRveFhWd29I?oc=5\" target=\"_blank\">Opinion | What’s in a name?",
+    "source": "Google News AI",
+    "time": "2026-11-30T12:30:15Z"
   },
   {
     "title": "Netomi unlocks the agentic web for the enterprise",
