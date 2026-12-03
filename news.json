@@ -1,38 +1,164 @@
 [
   {
-    "title": "'More powerful than many governments': DeSantis keeps up AI, Big Tech critiques - Politico",
-    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPMG03V1lJTEZlNXV3NjJ3ejA1d2dfS1FpbjJXRjNtTjlxS2R6TEpwRHdYaGlueTJBYjk1YmVpa3pfcmZQVkE3TzVnSVVpc0l4RkJFdXQ1Z3Bndm9fLVQyZldWXzZSQi0xVjNBYzAtTjR1MWprdHI3RVQ2T0FXU0NybkVB?oc=5",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxPMG03V1lJTEZlNXV3NjJ3ejA1d2dfS1FpbjJXRjNtTjlxS2R6TEpwRHdYaGlueTJBYjk1YmVpa3pfcmZQVkE3TzVnSVVpc0l4RkJFdXQ1Z3Bndm9fLVQyZldWXzZSQi0xVjNBYzAtTjR1MWprdHI3RVQ2T0FXU0NybkVB?oc=5\" target=\"_blank\">'More powerful than many governments': DeSantis kee",
+    "title": "The most important indicator in AI hasn’t turned red yet",
+    "link": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+    "summary": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
+    "source": "TechCrunch AI",
+    "time": "2026-12-03T19:59:55Z"
+  },
+  {
+    "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+    "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+    "summary": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.",
+    "source": "TechCrunch AI",
+    "time": "2026-12-03T19:52:11Z"
+  },
+  {
+    "title": "Google faces lawsuit from parents over AI in schools - WBAL-TV",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTGpuaVNsVUZaVkNCakUxTTNfdzNNOVVaQUdGN1U1Y1kzanhZMk1PMkZnZEctMVlXOXh4b2pRQmNnZFRpQ0FHLUtGekFxTnZVTGlZdmhWOFFCUGxUQkxOS29rTDMwT3RJV0tVVUxfMUN5ZFN2MkRSMlpUeFlMMWFjZ1dR?oc=5",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxQTGpuaVNsVUZaVkNCakUxTTNfdzNNOVVaQUdGN1U1Y1kzanhZMk1PMkZnZEctMVlXOXh4b2pRQmNnZFRpQ0FHLUtGekFxTnZVTGlZdmhWOFFCUGxUQkxOS29rTDMwT3RJV0tVVUxfMUN5ZFN2MkRSMlpUeFlMMWFjZ1dR?oc=5\" target=\"_blank\">Google faces lawsuit from parents over AI in school",
     "source": "Google News AI",
-    "time": "2026-12-02T17:56:00Z"
+    "time": "2026-12-03T19:45:00Z"
   },
   {
-    "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
-    "link": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
-    "summary": "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.\"",
+    "title": "Has AI cracked encryption? - The Latest - The Guardian",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdnZDZTc1clNkM3BOSXdLT2RPeEJJYmZYRHloLUQxMmNWOGhMM1h1bFh1ek1kSkdyaTFkVmVqRVlzanBzczBoVXllUkZzUlNJSFpVS1VCZVlDUmZQZDNiMFpBNUJwZTJFVGxYSnQ0UGpfcGotYXk3MHBJQXNyRzM5WW1TRlAteUsxcm9lWXBNek0?oc=5",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxNdnZDZTc1clNkM3BOSXdLT2RPeEJJYmZYRHloLUQxMmNWOGhMM1h1bFh1ek1kSkdyaTFkVmVqRVlzanBzczBoVXllUkZzUlNJSFpVS1VCZVlDUmZQZDNiMFpBNUJwZTJFVGxYSnQ0UGpfcGotYXk3MHBJQXNyRzM5WW1TRlAteUsxcm9lWXBNek0?oc=5\" target=\"_blank\">Has AI cracked encryption? - The",
+    "source": "Google News AI",
+    "time": "2026-12-03T18:33:00Z"
+  },
+  {
+    "title": "Introducing mid-conversation instructions in the Gemini API",
+    "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+    "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_light_1a_horizon_2784x1566.max-600x600.format-webp.webp\">Update system instructions and tools mid-conversation while preserving your prompt cache.",
+    "source": "Google AI",
+    "time": "2026-12-03T18:00:00Z"
+  },
+  {
+    "title": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
+    "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/",
+    "summary": "Accelerated computing is helping close the gap between today’s quantum processors and machines that can solve some of science’s hardest problems. At NVIDIA GTC Washington, D.C. on Wednesday, Sam Stanwyck, director of quantum product at NVIDIA, outlined progress on two fronts: building better quantum",
+    "source": "NVIDIA",
+    "time": "2026-12-03T17:43:50Z"
+  },
+  {
+    "title": "‘The board did not ask me to leave,’ Jensen Huang says",
+    "link": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
+    "summary": "Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee.",
     "source": "TechCrunch AI",
-    "time": "2026-12-02T17:02:00Z"
+    "time": "2026-12-03T17:36:34Z"
   },
   {
-    "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
-    "link": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
-    "summary": "In his 12 hour closed door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him.",
+    "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
+    "link": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
+    "summary": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huang told lawmakers.",
     "source": "TechCrunch AI",
-    "time": "2026-12-02T16:55:23Z"
+    "time": "2026-12-03T16:40:08Z"
   },
   {
-    "title": "Instagram cracks down on undisclosed realistic AI-generated content",
-    "link": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
-    "summary": "AI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure, the company says.",
+    "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
+    "link": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
+    "summary": "Aikido's revenue has grown 400% in 10 months to about $100 million.",
     "source": "TechCrunch AI",
-    "time": "2026-12-02T16:00:00Z"
+    "time": "2026-12-03T16:27:49Z"
   },
   {
-    "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
-    "link": "https://huggingface.co/blog/allenai/molmoweb2",
+    "title": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
+    "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
+    "summary": "At a time when the world is expected to face a shortage of 11 million healthcare workers by 2030, super intelligence can help deliver more care and more breakthroughs for every patient, NVIDIA’s Rory Kelleher said in a healthcare spotlight session Wednesday at NVIDIA GTC Washington, D.C.  Kelleher, ",
+    "source": "NVIDIA",
+    "time": "2026-12-03T16:00:33Z"
+  },
+  {
+    "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+    "link": "https://huggingface.co/blog/allenai/molmo3",
     "summary": "",
     "source": "Hugging Face",
-    "time": "2026-12-02T15:59:23Z"
+    "time": "2026-12-03T15:55:32Z"
+  },
+  {
+    "title": "Tech companies issue urgent call for advanced security over AI threat - BBC",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE14LURyVGRyUHdHNlEtM3BzNlVCVjFLMDd2YWN0emxVcUFGSy00Skp3b2FqcFh1Y3N4c2EwYlpod1dfZFdPaGpPODZOTGVuVG9WQ3EtUHJIZmNTcDA?oc=5",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE14LURyVGRyUHdHNlEtM3BzNlVCVjFLMDd2YWN0emxVcUFGSy00Skp3b2FqcFh1Y3N4c2EwYlpod1dfZFdPaGpPODZOTGVuVG9WQ3EtUHJIZmNTcDA?oc=5\" target=\"_blank\">Tech companies issue urgent call for advanced security over AI threat</a>&nbsp;&nbsp;<font color=\"#6f6f6",
+    "source": "Google News AI",
+    "time": "2026-12-03T14:55:41Z"
+  },
+  {
+    "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+    "link": "https://openai.com/business/customer-stories/intuit",
+    "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+    "source": "OpenAI",
+    "time": "2026-12-03T14:00:00Z"
+  },
+  {
+    "title": "3 Gemini holiday trends — and prompts to try",
+    "link": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+    "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_Holiday_Trends.max-600x600.format-webp.webp\">See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.",
+    "source": "Google AI",
+    "time": "2026-12-03T14:00:00Z"
+  },
+  {
+    "title": "Rethinking governance for AI at scale",
+    "link": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+    "summary": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational controls where users intuitively expect to ",
+    "source": "MIT Tech Review",
+    "time": "2026-12-03T14:00:00Z"
+  },
+  {
+    "title": "Building for two complementary modes of AI work",
+    "link": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
+    "summary": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance an",
+    "source": "MIT Tech Review",
+    "time": "2026-12-03T14:00:00Z"
+  },
+  {
+    "title": "How we measure alignment",
+    "link": "https://openai.com/index/how-we-measure-alignment",
+    "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+    "source": "OpenAI",
+    "time": "2026-12-03T12:00:00Z"
+  },
+  {
+    "title": "Pillsbury is rethinking access to its collective legal knowledge",
+    "link": "https://openai.com/business/customer-stories/pillsbury",
+    "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
+    "source": "OpenAI",
+    "time": "2026-12-03T08:00:00Z"
+  },
+  {
+    "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+    "link": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+    "summary": "",
+    "source": "Hugging Face",
+    "time": "2026-12-03T05:01:31Z"
+  },
+  {
+    "title": "‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year",
+    "link": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/",
+    "summary": "In just one year, the U.S. Department of Energy (DOE)’s Genesis Mission has gone from executive order to hundreds of projects ranging from fusion energy to critical materials. Darío Gil, under secretary for science at the U.S. DOE, and Ian Buck, vice president of hyperscale and high-performance comp",
+    "source": "NVIDIA",
+    "time": "2026-12-02T21:58:18Z"
+  },
+  {
+    "title": "Artificial intelligence and the future of public opinion research - Nature",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ZQ1phckluV04zTmtTV2NXQThGQXcxanp1RkxWMVlEWG03SFJlbUZNSkc1eWVQMTM3RGxjUG1ZVzl5LUtpUTRvNFZjbVpLM2Z3Rm9NTVFHeG1WSEU2UEJN?oc=5",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ZQ1phckluV04zTmtTV2NXQThGQXcxanp1RkxWMVlEWG03SFJlbUZNSkc1eWVQMTM3RGxjUG1ZVzl5LUtpUTRvNFZjbVpLM2Z3Rm9NTVFHeG1WSEU2UEJN?oc=5\" target=\"_blank\">Artificial intelligence and the future of public opinion research</a>&nbsp;&nbsp;<font color=\"#6f6f",
+    "source": "Google News AI",
+    "time": "2026-12-02T20:03:11Z"
+  },
+  {
+    "title": "The demand for frontier intelligence",
+    "link": "https://openai.com/index/the-demand-for-frontier-intelligence",
+    "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+    "source": "OpenAI",
+    "time": "2026-12-02T20:00:00Z"
+  },
+  {
+    "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+    "link": "https://openai.com/business/customer-stories/leave-a-nest",
+    "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
+    "source": "OpenAI",
+    "time": "2026-12-02T20:00:00Z"
   },
   {
     "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
@@ -42,20 +168,6 @@
     "time": "2026-12-02T15:06:47Z"
   },
   {
-    "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
-    "link": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
-    "summary": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots",
-    "source": "TechCrunch AI",
-    "time": "2026-12-02T14:35:00Z"
-  },
-  {
-    "title": "AWS is making Anthropic Claude available on-premises for the first time",
-    "link": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
-    "summary": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customer's data centers for the first time.",
-    "source": "TechCrunch AI",
-    "time": "2026-12-02T14:00:00Z"
-  },
-  {
     "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
     "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
     "summary": "The last few technology waves were digital. The next one is physical, Rev Lebaredian, vice president of physical AI simulation at NVIDIA, said Tuesday at GTC Washington, D.C., where he announced new open models for humanoid robots and navigation, a safety-certified robot chip and a research humanoid",
@@ -63,10 +175,10 @@
     "time": "2026-12-02T01:19:00Z"
   },
   {
-    "title": "Bringing dots to more people in ChatGPT",
-    "link": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-    "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
-    "source": "OpenAI",
+    "title": "Voice Code Bench joins the Open ASR Leaderboard",
+    "link": "https://huggingface.co/blog/voice-code-bench",
+    "summary": "",
+    "source": "Hugging Face",
     "time": "2026-12-02T00:00:00Z"
   },
   {
@@ -77,46 +189,11 @@
     "time": "2026-12-01T23:13:57Z"
   },
   {
-    "title": "NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
-    "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/",
-    "summary": "Putting agents to work requires secure, trusted infrastructure — and NVIDIA and its partners are collaborating to build these systems for every industry, shared Justin Boitano, the company’s vice president of enterprise, Tuesday at NVIDIA GTC Washington, D.C. “Agents are the new applications putting",
-    "source": "NVIDIA",
-    "time": "2026-12-01T22:23:50Z"
-  },
-  {
-    "title": "NVIDIA’s Ian Buck: America’s SI Infrastructure Is Being Built at Home, and Headed to Orbit",
-    "link": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/",
-    "summary": "NVIDIA will send its Vera Rubin supercomputer into orbit next year, NVIDIA’s Ian Buck said Tuesday at GTC Washington, D.C. Buck unveiled NVIDIA Kyber Galaxy, a full Vera Rubin NVL72 system redesigned with SpaceX for orbital computing, launching in 2027. Buck, vice president of hyperscale and high-pe",
-    "source": "NVIDIA",
-    "time": "2026-12-01T22:12:59Z"
-  },
-  {
-    "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
-    "link": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
-    "summary": "Amazon EC2 P7 UltraServers and instances powered by the NVIDIA Vera Rubin platform, including Vera Rubin NVL72 systems, are now generally available, expanding AWS customers’ access to accelerated computing for model training, inference and agentic AI. The new EC2 P7 UltraServers and instances give c",
-    "source": "NVIDIA",
-    "time": "2026-12-01T18:00:22Z"
-  },
-  {
-    "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
-    "link": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
-    "summary": "",
-    "source": "Google DeepMind",
-    "time": "2026-12-01T17:01:46Z"
-  },
-  {
-    "title": "Accurate scientific data curation and citation verification with Google Antigravity",
-    "link": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
-    "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
-    "source": "Google DeepMind",
-    "time": "2026-12-01T16:58:29Z"
-  },
-  {
-    "title": "OpenAI and AWS expand partnership at re:Invent",
-    "link": "https://openai.com/index/openai-aws-reinvent-2026",
-    "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
-    "source": "OpenAI",
-    "time": "2026-12-01T16:30:00Z"
+    "title": "Artificial intelligence is coming for cryptography - The Economist",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMUVjYzBKZWR5S3JIeFFIb2kyRzBaMF9XR25LRG9YU3ZXNEVmM0paT2M5dHZGMWlCWk5uRnBEaENnTy1LcnNWYUdsTWFBSHdPY3BZUElQZlVGbkNZVTBjb09pREM1T01Cc1FBSFdvTGpGS2pWcE5mQTl2a29mazFaSnA2SzdZZjRMS1B0dHhTNjNQQzBFNmhMM2p5aUczNHF4dF9NWnp5Ykw2Slllb1RJ?oc=5",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxOMUVjYzBKZWR5S3JIeFFIb2kyRzBaMF9XR25LRG9YU3ZXNEVmM0paT2M5dHZGMWlCWk5uRnBEaENnTy1LcnNWYUdsTWFBSHdPY3BZUElQZlVGbkNZVTBjb09pREM1T01Cc1FBSFdvTGpGS2pWcE5mQTl2a29mazFaSnA2SzdZZjRMS1B0dHhTNjNQQzBFNmhMM2p5aUczNHF4dF9NWnp5Ykw2Slllb1RJ?oc=5\" target=",
+    "source": "Google News AI",
+    "time": "2026-12-01T19:24:38Z"
   },
   {
     "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
@@ -131,82 +208,5 @@
     "summary": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s workloads are far more ambiguous and probabilisti",
     "source": "MIT Tech Review",
     "time": "2026-12-01T15:00:00Z"
-  },
-  {
-    "title": "Securing the enterprise with AI detection and response",
-    "link": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
-    "summary": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which files, identities, ap",
-    "source": "MIT Tech Review",
-    "time": "2026-12-01T13:00:00Z"
-  },
-  {
-    "title": "Raising the stakes for enterprise networks with AI modernization",
-    "link": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
-    "summary": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tasks conducted by AI agents generate an estimated 450% more network traffic than t",
-    "source": "MIT Tech Review",
-    "time": "2026-12-01T12:00:00Z"
-  },
-  {
-    "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
-    "link": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
-    "summary": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers.&#160; The news, which comes after days of speculation among AI and security researchers about a “bombshell” breakthroug",
-    "source": "MIT Tech Review",
-    "time": "2026-12-01T10:25:16Z"
-  },
-  {
-    "title": "State of Open Source on Hugging Face: Fall 2026",
-    "link": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
-    "summary": "",
-    "source": "Hugging Face",
-    "time": "2026-11-30T22:15:02Z"
-  },
-  {
-    "title": "Trump Business Allies Are Barely Using ‘Super Intelligence’ Term In Official Capacity - Forbes",
-    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNZ05ZWWRsZVBVS2FkWm4wZXFnN3VSWXlrVDZ5ckIzOFFNMVVYdk9maF9pOXNzY21OUDRyOUkyT3hRaklDcmVOdnFyYlZzMmNjTk1MeklYODZkekdfZ0k1ZEM2NEFRbjl4RzNGX1NrMF8zMnk0djdhb2FMRkRyaXlnN2NXS21YRGFFMElUZGlabkhxTFpRV191LVdHY0x2UlZkaWFWZEpSRmVtSlI0dDlMaFhBRjc5TWtKeVFQak96YS1qamZXQVpMaWJuX25PanZaNUxVRWVWLU9VNDJac1F0dWhMRFdBMW5j?oc=5",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi6AFBVV95cUxNZ05ZWWRsZVBVS2FkWm4wZXFnN3VSWXlrVDZ5ckIzOFFNMVVYdk9maF9pOXNzY21OUDRyOUkyT3hRaklDcmVOdnFyYlZzMmNjTk1MeklYODZkekdfZ0k1ZEM2NEFRbjl4RzNGX1NrMF8zMnk0djdhb2FMRkRyaXlnN2NXS21YRGFFMElUZGlabkhxTFpRV191LVdHY0x2UlZkaWFWZEpSRmVtSlI0dDlMaFhBRjc5TWtKeV",
-    "source": "Google News AI",
-    "time": "2026-11-30T21:04:19Z"
-  },
-  {
-    "title": "AI has helped crack the No. 1 problem in math. What now?",
-    "link": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
-    "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,&#160;sign up here. At a conference in the UK’s Houses of Parliament last week, Timothy Gowers, a mathematician at the University of Cambridge who won the Fields Medal (the most",
-    "source": "MIT Tech Review",
-    "time": "2026-11-30T18:19:07Z"
-  },
-  {
-    "title": "How agents are reshaping software engineering",
-    "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
-    "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Varun_Antigravity_Hero_2784x156.max-600x600.format-webp.webp\">Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
-    "source": "Google AI",
-    "time": "2026-11-30T17:00:00Z"
-  },
-  {
-    "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
-    "link": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
-    "summary": "",
-    "source": "Hugging Face",
-    "time": "2026-11-30T15:10:01Z"
-  },
-  {
-    "title": "We're rolling out a new model training control for Search Services History.",
-    "link": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
-    "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Search_Control_social.max-600x600.format-webp.webp\">Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
-    "source": "Google AI",
-    "time": "2026-11-30T15:00:00Z"
-  },
-  {
-    "title": "Opinion | What’s in a name? Trump wants everyone to stop calling AI artificial intelligence - Poynter",
-    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQkR0dmw3WjJjb19GeEVwc3dISWN3RjI1QnYyY2w5M2x5aFF1OVJhdVZhWHMtb3VVVmh2cnZLMHJOU1ZqUDNCWDNNblRjdnQ2b042VTRqalJsVElYTTc4RlZvY19kNl9NdXVOS25DOENpMndCLXV2a2F4eVJVR0tET19WODhQbjlvTUY0UkRveFhWd29I?oc=5",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxPQkR0dmw3WjJjb19GeEVwc3dISWN3RjI1QnYyY2w5M2x5aFF1OVJhdVZhWHMtb3VVVmh2cnZLMHJOU1ZqUDNCWDNNblRjdnQ2b042VTRqalJsVElYTTc4RlZvY19kNl9NdXVOS25DOENpMndCLXV2a2F4eVJVR0tET19WODhQbjlvTUY0UkRveFhWd29I?oc=5\" target=\"_blank\">Opinion | What’s in a name?",
-    "source": "Google News AI",
-    "time": "2026-11-30T12:30:15Z"
-  },
-  {
-    "title": "Netomi unlocks the agentic web for the enterprise",
-    "link": "https://openai.com/business/customer-stories/netomi-2026",
-    "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
-    "source": "OpenAI",
-    "time": "2026-11-30T08:00:00Z"
   }
 ]
