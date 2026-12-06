@@ -1,5 +1,12 @@
 [
   {
+    "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+    "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+    "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+    "source": "TechCrunch AI",
+    "time": "2026-12-05T20:22:40Z"
+  },
+  {
     "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
     "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
     "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
@@ -7,18 +14,18 @@
     "time": "2026-12-05T18:51:03Z"
   },
   {
+    "title": "British spy chief warns of AI's 'catastrophic risks' and cyber disruption ahead - ABC News - Breaking News, Latest News and Videos",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOczFWTHNNOTB3SVlVOTZkZlJLM183LWRhdzlhcjdTVE5PaU5QRUxxeGhGZC1Nb1hfNnlzamh5VTEzXzZVT09RY3NxNDJhM2g5YkktM0VPRW5MdThzWDI3ejhXNnNkV3I3aG94WklQQTR1QWtFcHZYdXVmbmlkdUpvR1J0RnJyenRpbnlOQVpuRWtMV0RZM1k4WkdlLWNxVzR3YndEUG1R0gGrAUFVX3lxTE44NlRVVUlkWUxvQjc3eFJrZTZXaU93MzBxWFZSajVSU0lKTWU0Rmt1bkxBUkVfMHZiLU1TMko3UnQ3UWVlN0hzWGdWN01jOWpXTFQ2elhmTEtZSWQ1RjRPR2RHTFlFcFVmbEIyWUVhdkNMYWZQVlM1UnN3MmJaX0NkenNkZTM5Qk9WNS1HR2xLZzhnWmxrWmxyUTdqNGo3QXlWVGJ0cHJYWW1UZw?oc=5",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxOczFWTHNNOTB3SVlVOTZkZlJLM183LWRhdzlhcjdTVE5PaU5QRUxxeGhGZC1Nb1hfNnlzamh5VTEzXzZVT09RY3NxNDJhM2g5YkktM0VPRW5MdThzWDI3ejhXNnNkV3I3aG94WklQQTR1QWtFcHZYdXVmbmlkdUpvR1J0RnJyenRpbnlOQVpuRWtMV0RZM1k4WkdlLWNxVzR3YndEUG1R0gGrAUFVX3lxTE44NlRVVUlkWU",
+    "source": "Google News AI",
+    "time": "2026-12-05T17:39:18Z"
+  },
+  {
     "title": "Jensen Huang does not recall",
     "link": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
     "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
     "source": "TechCrunch AI",
     "time": "2026-12-05T16:45:11Z"
-  },
-  {
-    "title": "UK spy chief urges leaders to ‘act now’ to contain risks posed by AI - Al Jazeera",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQX2xRWWVXVmdLTHRCblhXRWFXVnlaR2FCcUVuVTFyNVJOWnVnZG0yZ3JZOFJBQURYY3R5ZHF3ZDlJX3JObFQ3RWhUNnVHci1FcnRsMmg0bTY0amlLWFphbkRKZDRiZUJ0cDhXQjhzY245ZURGR1MzdG14cnFBUHFtUEhYMGRyamczSFpYSF8wcDdnMU5laHdCS3ZqckJCVmNGbFMyd3JKbFZzQ0HSAbABQVVfeXFMTVV1RWNZOXFzNm5EcGFvZ1pVa2lqMXNaY2laZFRtYjFlOFFZcDNxSkpVNmQwNFUzUDRQa1lNdVNHZk11WC1HVTRyYkhfOWZyaTh3c0lvazk1T3hNYTJTUjJ1ODY4eVYtX2tuQ1JiMHpTZ0txYkl1Rk5Lek1USjRPbkV0QWRRRFBiOTcyY1pZQjV4d29KMWhjSzhrMHdPV2RsNW9JelZYZGszVnF2OXQtb04?oc=5",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxQX2xRWWVXVmdLTHRCblhXRWFXVnlaR2FCcUVuVTFyNVJOWnVnZG0yZ3JZOFJBQURYY3R5ZHF3ZDlJX3JObFQ3RWhUNnVHci1FcnRsMmg0bTY0amlLWFphbkRKZDRiZUJ0cDhXQjhzY245ZURGR1MzdG14cnFBUHFtUEhYMGRyamczSFpYSF8wcDdnMU5laHdCS3ZqckJCVmNGbFMyd3JKbFZzQ0HSAbABQVVfeXFMTVV1RW",
-    "source": "Google News AI",
-    "time": "2026-12-05T15:04:27Z"
   },
   {
     "title": "How a ‘completely fake’ phone call is linked to MI6 chief’s warning about Russian cyber-attacks - The Guardian",
@@ -61,13 +68,6 @@
     "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
     "source": "TechCrunch AI",
     "time": "2026-12-05T00:14:47Z"
-  },
-  {
-    "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
-    "link": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
-    "summary": "You want chips? TSMC is going to pour another $100 billion into its  new Arizona chip factory.",
-    "source": "TechCrunch AI",
-    "time": "2026-12-04T22:07:35Z"
   },
   {
     "title": "Aided by A.I., China Is Said to Have Hacked Several U.S. Agencies - The New York Times",
