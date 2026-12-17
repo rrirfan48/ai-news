@@ -1,5 +1,19 @@
 [
   {
+    "title": "These 10 charts show what changed in AI in 2026",
+    "link": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+    "summary": "It’s been a crazy year for AI.&#160; The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself.&#160; At the same time, the AI boom continues to concentrate power among a handful of countries and companies",
+    "source": "MIT Tech Review",
+    "time": "2026-12-17T09:40:09Z"
+  },
+  {
+    "title": "How Higgsfield built a fast-growing business around AI video",
+    "link": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+    "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
+    "source": "TechCrunch AI",
+    "time": "2026-12-17T04:53:24Z"
+  },
+  {
     "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
     "link": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
     "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
@@ -14,6 +28,13 @@
     "time": "2026-12-17T00:21:58Z"
   },
   {
+    "title": "PerfectTed is making AI everyone’s advantage",
+    "link": "https://openai.com/business/customer-stories/perfectted",
+    "summary": "<p>Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.</p>",
+    "source": "OpenAI",
+    "time": "2026-12-17T00:00:00Z"
+  },
+  {
     "title": "Google launches Titanium, its first dedicated frontier cyber model",
     "link": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
     "summary": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
@@ -21,11 +42,18 @@
     "time": "2026-12-16T22:01:11Z"
   },
   {
-    "title": "States Sue A.I. Companies Over ‘Ultrahazardous Activity’ - The New York Times",
-    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcUtvcEswNWthWFdZWFVwVGloT2VLMHVsc3QtVGZOOThDd2loMDlQb2R1Tl9Jd2JnODZVVE9fMTN1TFVZX21UZ1dKTG4wSTV4STFpeDAySDFuanl5RHF5a1pkenJkWFE3THZMZVR4Wi14MUpNNDhmOU1vVWNSVWxxVWYzNkh5Zw?oc=5",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxOcUtvcEswNWthWFdZWFVwVGloT2VLMHVsc3QtVGZOOThDd2loMDlQb2R1Tl9Jd2JnODZVVE9fMTN1TFVZX21UZ1dKTG4wSTV4STFpeDAySDFuanl5RHF5a1pkenJkWFE3THZMZVR4Wi14MUpNNDhmOU1vVWNSVWxxVWYzNkh5Zw?oc=5\" target=\"_blank\">States Sue A.I. Companies Over ‘Ultrahazardou",
+    "title": "Google says it will let schools turn off its AI features following a $1B settlement - AP News",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPV09sZ0d6bnF1S1VkMkhydnFBLUg3OFZqcHcwcDhRR1NhcTgzQTBHT183cjR5aDV6bDVkajl4aENHbkptS2h0RHVhdGZqZFNBbmpzOXp6R3lLRkdaZGdsc1pPUVVoeFVMb2RBNHA0UXZOUDcta1FidThTMC1UOXdnVUYxckpzb1RvOHhSaE1iVERaWUxURlVIMy1LNGhQMURJTjE0STd6eXVYZ2Zrdnc?oc=5",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxPV09sZ0d6bnF1S1VkMkhydnFBLUg3OFZqcHcwcDhRR1NhcTgzQTBHT183cjR5aDV6bDVkajl4aENHbkptS2h0RHVhdGZqZFNBbmpzOXp6R3lLRkdaZGdsc1pPUVVoeFVMb2RBNHA0UXZOUDcta1FidThTMC1UOXdnVUYxckpzb1RvOHhSaE1iVERaWUxURlVIMy1LNGhQMURJTjE0STd6eXVYZ2Zrdnc?oc=5\" target=\"",
     "source": "Google News AI",
-    "time": "2026-12-16T21:10:09Z"
+    "time": "2026-12-16T21:31:00Z"
+  },
+  {
+    "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools - BBC",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1HblJuaG9qX29XMlp5UUY3N2RLcldZRmVzZXJiTFNrdmtpeHJnYmtrYU1qTTQtQjVldHJtU0NaZmx3Tk91bjJ0eDc1ajM4VVE2RkF1S2U4RWlBSE0?oc=5",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE1HblJuaG9qX29XMlp5UUY3N2RLcldZRmVzZXJiTFNrdmtpeHJnYmtrYU1qTTQtQjVldHJtU0NaZmx3Tk91bjJ0eDc1ajM4VVE2RkF1S2U4RWlBSE0?oc=5\" target=\"_blank\">Google to pay record $1bn over 'pushing' AI tools on children and schools</a>&nbsp;&nbsp;<font color=\"#6",
+    "source": "Google News AI",
+    "time": "2026-12-16T21:15:58Z"
   },
   {
     "title": "State AGs say they don’t need new laws to rein in frontier AI",
@@ -35,11 +63,11 @@
     "time": "2026-12-16T20:48:54Z"
   },
   {
-    "title": "The unfolding Jensen Huang scandal: a timeline",
-    "link": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
-    "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
-    "source": "TechCrunch AI",
-    "time": "2026-12-16T20:40:00Z"
+    "title": "Google Agrees to Pay $1 Billion and Let Students Search Online Without A.I. - The New York Times",
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQT1VqZWdhZ3h0NXJCUGlsa0tPRHYzZDZQZ3RVLWJjd216LW92dkctY1FrV1NaTTU0eWFuaDBiSWhtZ3dNdkhGZmFkQUJ4VlRFNmNkNi12dUR5ckNiUXZXSXhJVkZzdmR2M3pBd1Zlbk4wbmcwODJLdXl2bnZ4c3lZNw?oc=5",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxQT1VqZWdhZ3h0NXJCUGlsa0tPRHYzZDZQZ3RVLWJjd216LW92dkctY1FrV1NaTTU0eWFuaDBiSWhtZ3dNdkhGZmFkQUJ4VlRFNmNkNi12dUR5ckNiUXZXSXhJVkZzdmR2M3pBd1Zlbk4wbmcwODJLdXl2bnZ4c3lZNw?oc=5\" target=\"_blank\">Google Agrees to Pay $1 Billion and Let Students Sear",
+    "source": "Google News AI",
+    "time": "2026-12-16T17:16:36Z"
   },
   {
     "title": "Advancing frontier cyber defense with Gemini Titanium",
@@ -49,32 +77,11 @@
     "time": "2026-12-16T16:00:00Z"
   },
   {
-    "title": "4 states sue AI companies for more safety measures before 'high-risk' technology is released - PBS",
-    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNUZvdGRsRUtnNzVYUy1wOFRXVTBkZFRQRGRVYnhFZVBhaVVLU2loQXRncVBTdi1sMlNlUkpfUUFHWTRUYmJfUWR0VW1BYVBLdGpQdll3QktkTXc5bEZkZndDNTVYUUVtVFBLdk94LXZ1eDBzdUI1c3E1UjRFcnMzeENvc2h5VEVSNHBjWFBaUVppNzdiTGRQNzdBdlk0bzE5VnVXVEhaak9aMXlWdGg2OW56VXlBTnhhREtTUHphNFhjMEU1?oc=5",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxPNUZvdGRsRUtnNzVYUy1wOFRXVTBkZFRQRGRVYnhFZVBhaVVLU2loQXRncVBTdi1sMlNlUkpfUUFHWTRUYmJfUWR0VW1BYVBLdGpQdll3QktkTXc5bEZkZndDNTVYUUVtVFBLdk94LXZ1eDBzdUI1c3E1UjRFcnMzeENvc2h5VEVSNHBjWFBaUVppNzdiTGRQNzdBdlk0bzE5VnVXVEhaak9aMXlWdGg2OW56VXlBTnhhRE",
-    "source": "Google News AI",
-    "time": "2026-12-16T14:49:26Z"
-  },
-  {
-    "title": "How Hackers Are Stealing Your Deepest Secrets - The New York Times",
-    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQzM3UGFweVpsRDRmbUxPY0RzQmZONXdVX0VWZWQ2VEp3OGtTUGt6WEh4aTFFMUlEekc5enVOaGU4US1vWUMtd1pnVU5WY2NYMUVLa0pWUU1wZ1VvM0JiQjY5X0xKNzIwYzVkbVBaY1FVcGRaUkpKWnR5WTd3R29XT3ppaDc0UU0?oc=5",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxOQzM3UGFweVpsRDRmbUxPY0RzQmZONXdVX0VWZWQ2VEp3OGtTUGt6WEh4aTFFMUlEekc5enVOaGU4US1vWUMtd1pnVU5WY2NYMUVLa0pWUU1wZ1VvM0JiQjY5X0xKNzIwYzVkbVBaY1FVcGRaUkpKWnR5WTd3R29XT3ppaDc0UU0?oc=5\" target=\"_blank\">How Hackers Are Stealing Your Deepest Secret",
-    "source": "Google News AI",
-    "time": "2026-12-16T14:15:31Z"
-  },
-  {
     "title": "Bots have taken over the internet. The data confirms it",
     "link": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
     "summary": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time.&#160; That&#8217;s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a kind of S",
     "source": "MIT Tech Review",
     "time": "2026-12-16T14:00:00Z"
-  },
-  {
-    "title": "Artificial intelligence drives divergent emission futures - Nature",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBuZG9scHg5Z05oRElwRHdjR3B2U09Ba0k1aXU2WjcxUktzSkxuMzUtRElnQjZYWTZaellFMEZXaXRMbXhJVWtIdURuQ0F2VF9zbFJxUWtzeFEwQkxKQXF3?oc=5",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTFBuZG9scHg5Z05oRElwRHdjR3B2U09Ba0k1aXU2WjcxUktzSkxuMzUtRElnQjZYWTZaellFMEZXaXRMbXhJVWtIdURuQ0F2VF9zbFJxUWtzeFEwQkxKQXF3?oc=5\" target=\"_blank\">Artificial intelligence drives divergent emission futures</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Natu",
-    "source": "Google News AI",
-    "time": "2026-12-16T13:38:34Z"
   },
   {
     "title": "Modernizing enterprise infrastructure for AI",
@@ -105,6 +112,13 @@
     "time": "2026-12-16T12:20:44Z"
   },
   {
+    "title": "States Sue A.I. Companies Over ‘Ultrahazardous Activity’ - The New York Times",
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcUtvcEswNWthWFdZWFVwVGloT2VLMHVsc3QtVGZOOThDd2loMDlQb2R1Tl9Jd2JnODZVVE9fMTN1TFVZX21UZ1dKTG4wSTV4STFpeDAySDFuanl5RHF5a1pkenJkWFE3THZMZVR4Wi14MUpNNDhmOU1vVWNSVWxxVWYzNkh5Zw?oc=5",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxOcUtvcEswNWthWFdZWFVwVGloT2VLMHVsc3QtVGZOOThDd2loMDlQb2R1Tl9Jd2JnODZVVE9fMTN1TFVZX21UZ1dKTG4wSTV4STFpeDAySDFuanl5RHF5a1pkenJkWFE3THZMZVR4Wi14MUpNNDhmOU1vVWNSVWxxVWYzNkh5Zw?oc=5\" target=\"_blank\">States Sue A.I. Companies Over ‘Ultrahazardou",
+    "source": "Google News AI",
+    "time": "2026-12-16T11:37:56Z"
+  },
+  {
     "title": "How Deutsche Telekom turns conversation into connection",
     "link": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
     "summary": "<p>Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.</p>",
@@ -133,16 +147,16 @@
     "time": "2026-12-15T18:00:53Z"
   },
   {
-    "title": "Dynamic Weird Machine Programming",
-    "link": "https://openai.com/index/dynamic-weird-machine-programming",
-    "summary": "<p>OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.</p>",
+    "title": "The judgement bubble",
+    "link": "https://openai.com/index/the-judgement-bubble",
+    "summary": "<p>Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.</p>",
     "source": "OpenAI",
     "time": "2026-12-15T18:00:00Z"
   },
   {
-    "title": "The judgement bubble",
-    "link": "https://openai.com/index/the-judgement-bubble",
-    "summary": "<p>Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.</p>",
+    "title": "Dynamic Weird Machine Programming",
+    "link": "https://openai.com/index/dynamic-weird-machine-programming",
+    "summary": "<p>OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.</p>",
     "source": "OpenAI",
     "time": "2026-12-15T18:00:00Z"
   },
@@ -194,19 +208,5 @@
     "summary": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Each job has to be practiced on the robot’s own body. To unders",
     "source": "MIT Tech Review",
     "time": "2026-12-15T08:24:23Z"
-  },
-  {
-    "title": "AI use is accelerating. So is the gap between companies.",
-    "link": "https://openai.com/index/enterprise-ai-in-2027",
-    "summary": "<p>Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.</p>",
-    "source": "OpenAI",
-    "time": "2026-12-15T06:00:00Z"
-  },
-  {
-    "title": "We might be easier to clone than we think",
-    "link": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
-    "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys), from his home in New",
-    "source": "MIT Tech Review",
-    "time": "2026-12-14T18:07:49Z"
   }
 ]
