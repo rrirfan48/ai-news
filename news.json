@@ -1,24 +1,38 @@
 [
   {
+    "title": "Artificial intelligence as assistive infrastructure for urban resilience - Nature",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8xRUJxSTJpQlJZdUY2TGtSQzFyT3NoUnRyWGdDaVk0NnNqc2VUdV9DQVB2a2RyRXI1aG03cUFKSXpYWWpLY1VsREU5UnlGaC1tUnRJQndIQ3JlbVUwT1RZ?oc=5",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE8xRUJxSTJpQlJZdUY2TGtSQzFyT3NoUnRyWGdDaVk0NnNqc2VUdV9DQVB2a2RyRXI1aG03cUFKSXpYWWpLY1VsREU5UnlGaC1tUnRJQndIQ3JlbVUwT1RZ?oc=5\" target=\"_blank\">Artificial intelligence as assistive infrastructure for urban resilience</a>&nbsp;&nbsp;<font color",
+    "source": "Google News AI",
+    "time": "2026-12-18T07:02:51Z"
+  },
+  {
+    "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+    "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+    "summary": "",
+    "source": "Hugging Face",
+    "time": "2026-12-18T05:00:13Z"
+  },
+  {
+    "title": "Anthropic offers $100m in grants to test AI-generated biology - BBC",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1M01pbWVpYWM4YnlPZUstbjQ3WHpkSFRqcTU0UUlveS1NbUg3aEx4VXVLUlJFMXJGSjEtWjk4OW00SXliRlRybEtpZHdvOFYxajZqY3I0RnBweTg?oc=5",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1M01pbWVpYWM4YnlPZUstbjQ3WHpkSFRqcTU0UUlveS1NbUg3aEx4VXVLUlJFMXJGSjEtWjk4OW00SXliRlRybEtpZHdvOFYxajZqY3I0RnBweTg?oc=5\" target=\"_blank\">Anthropic offers $100m in grants to test AI-generated biology</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BBC</",
+    "source": "Google News AI",
+    "time": "2026-12-18T03:17:44Z"
+  },
+  {
+    "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+    "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+    "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win --  the real-time AI model it said was coming.",
+    "source": "TechCrunch AI",
+    "time": "2026-12-18T01:32:25Z"
+  },
+  {
     "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
     "link": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
     "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
     "source": "TechCrunch AI",
     "time": "2026-12-18T01:02:00Z"
-  },
-  {
-    "title": "Ukraine war briefing: Russia to roll out more AI on battlefield, Putin says - The Guardian",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSXhscHoyV2kxNXVNSzFWN25zc1VMeFpVVHZWMGFBQmxBLVBUb1Q4WHB6aTFuZWxDbTBYUm5ZbGlUUEhuRWU2NFpYVzc5cXhkRkZ6RGItclpNd3lMeHFQN2xmQmJBZE1paWdPQlJ4ZEY3amQyUllTcWVfUzBMcUEzVTFpcTM3VWMtd2hhZjlIaEV0b2Q3UXQ3dkFsZGt1Z29zMEJWcnVwdUxqR2V0YVpVcA?oc=5",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxQSXhscHoyV2kxNXVNSzFWN25zc1VMeFpVVHZWMGFBQmxBLVBUb1Q4WHB6aTFuZWxDbTBYUm5ZbGlUUEhuRWU2NFpYVzc5cXhkRkZ6RGItclpNd3lMeHFQN2xmQmJBZE1paWdPQlJ4ZEY3amQyUllTcWVfUzBMcUEzVTFpcTM3VWMtd2hhZjlIaEV0b2Q3UXQ3dkFsZGt1Z29zMEJWcnVwdUxqR2V0YVpVcA?oc=5\" targe",
-    "source": "Google News AI",
-    "time": "2026-12-18T00:49:00Z"
-  },
-  {
-    "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
-    "link": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
-    "summary": "",
-    "source": "Hugging Face",
-    "time": "2026-12-17T22:51:03Z"
   },
   {
     "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
@@ -40,13 +54,6 @@
     "summary": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
     "source": "TechCrunch AI",
     "time": "2026-12-17T20:52:29Z"
-  },
-  {
-    "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
-    "link": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
-    "summary": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
-    "source": "TechCrunch AI",
-    "time": "2026-12-17T19:55:41Z"
   },
   {
     "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
@@ -105,13 +112,6 @@
     "time": "2026-12-17T09:40:09Z"
   },
   {
-    "title": "These 10 charts show what changed in AI in 2026 - MIT Technology Review",
-    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE85dzMwSGRqd1BQUWZXQVRicm5RT0M5YXlsNG8wc0RXN1BVV3BuQ0pyRXpFTEdaNUExYUMtejVvZkdkZWREQkkyS1JjdTd5bHdGOXNqeEg4clJFSXZmcGZtSW9WaWNwRXJYV1R3NFRyRjNBbW5QWHfSAXtBVV95cUxObkZ3LXh6QlNoOVRubWdtSDV4UE1jNXYwN08yUWxseXg3TF9oV254LTlIZFNidm9na0xaT3lrTmpJRUFIWHhXRDRxZjFhcEgxSDVNandHc3JaSXk3TXJsakNyV3NqTm5OX2FGd3BIaUo4NzUyaFJNUzk5Slk?oc=5",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE85dzMwSGRqd1BQUWZXQVRicm5RT0M5YXlsNG8wc0RXN1BVV3BuQ0pyRXpFTEdaNUExYUMtejVvZkdkZWREQkkyS1JjdTd5bHdGOXNqeEg4clJFSXZmcGZtSW9WaWNwRXJYV1R3NFRyRjNBbW5QWHfSAXtBVV95cUxObkZ3LXh6QlNoOVRubWdtSDV4UE1jNXYwN08yUWxseXg3TF9oV254LTlIZFNidm9na0xaT3lrTmpJRU",
-    "source": "Google News AI",
-    "time": "2026-12-17T09:40:09Z"
-  },
-  {
     "title": "PerfectTed is making AI everyone’s advantage",
     "link": "https://openai.com/business/customer-stories/perfectted",
     "summary": "<p>Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.</p>",
@@ -133,6 +133,27 @@
     "time": "2026-12-17T00:00:00Z"
   },
   {
+    "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+    "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+    "summary": "",
+    "source": "Google DeepMind",
+    "time": "2026-12-16T20:03:38Z"
+  },
+  {
+    "title": "Google Agrees to Pay $1 Billion and Let Students Search Online Without A.I. - The New York Times",
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQT1VqZWdhZ3h0NXJCUGlsa0tPRHYzZDZQZ3RVLWJjd216LW92dkctY1FrV1NaTTU0eWFuaDBiSWhtZ3dNdkhGZmFkQUJ4VlRFNmNkNi12dUR5ckNiUXZXSXhJVkZzdmR2M3pBd1Zlbk4wbmcwODJLdXl2bnZ4c3lZNw?oc=5",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxQT1VqZWdhZ3h0NXJCUGlsa0tPRHYzZDZQZ3RVLWJjd216LW92dkctY1FrV1NaTTU0eWFuaDBiSWhtZ3dNdkhGZmFkQUJ4VlRFNmNkNi12dUR5ckNiUXZXSXhJVkZzdmR2M3pBd1Zlbk4wbmcwODJLdXl2bnZ4c3lZNw?oc=5\" target=\"_blank\">Google Agrees to Pay $1 Billion and Let Students Sear",
+    "source": "Google News AI",
+    "time": "2026-12-16T17:16:36Z"
+  },
+  {
+    "title": "Advancing frontier cyber defense with Gemini Titanium",
+    "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+    "summary": "",
+    "source": "Google DeepMind",
+    "time": "2026-12-16T16:00:35Z"
+  },
+  {
     "title": "Advancing frontier cyber defense with Gemini Titanium",
     "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
     "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16.max-600x600.format-webp.webp\">Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
@@ -145,6 +166,13 @@
     "summary": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time.&#160; That&#8217;s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a kind of S",
     "source": "MIT Tech Review",
     "time": "2026-12-16T14:00:00Z"
+  },
+  {
+    "title": "Artificial intelligence drives divergent emission futures - Nature",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBuZG9scHg5Z05oRElwRHdjR3B2U09Ba0k1aXU2WjcxUktzSkxuMzUtRElnQjZYWTZaellFMEZXaXRMbXhJVWtIdURuQ0F2VF9zbFJxUWtzeFEwQkxKQXF3?oc=5",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTFBuZG9scHg5Z05oRElwRHdjR3B2U09Ba0k1aXU2WjcxUktzSkxuMzUtRElnQjZYWTZaellFMEZXaXRMbXhJVWtIdURuQ0F2VF9zbFJxUWtzeFEwQkxKQXF3?oc=5\" target=\"_blank\">Artificial intelligence drives divergent emission futures</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Natu",
+    "source": "Google News AI",
+    "time": "2026-12-16T13:38:34Z"
   },
   {
     "title": "Modernizing enterprise infrastructure for AI",
@@ -168,20 +196,6 @@
     "time": "2026-12-16T13:00:00Z"
   },
   {
-    "title": "States Sue A.I. Companies Over ‘Ultrahazardous Activity’ - The New York Times",
-    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcUtvcEswNWthWFdZWFVwVGloT2VLMHVsc3QtVGZOOThDd2loMDlQb2R1Tl9Jd2JnODZVVE9fMTN1TFVZX21UZ1dKTG4wSTV4STFpeDAySDFuanl5RHF5a1pkenJkWFE3THZMZVR4Wi14MUpNNDhmOU1vVWNSVWxxVWYzNkh5Zw?oc=5",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxOcUtvcEswNWthWFdZWFVwVGloT2VLMHVsc3QtVGZOOThDd2loMDlQb2R1Tl9Jd2JnODZVVE9fMTN1TFVZX21UZ1dKTG4wSTV4STFpeDAySDFuanl5RHF5a1pkenJkWFE3THZMZVR4Wi14MUpNNDhmOU1vVWNSVWxxVWYzNkh5Zw?oc=5\" target=\"_blank\">States Sue A.I. Companies Over ‘Ultrahazardou",
-    "source": "Google News AI",
-    "time": "2026-12-16T11:37:56Z"
-  },
-  {
-    "title": "How Hackers Are Stealing Your Deepest Secrets - The New York Times",
-    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQzM3UGFweVpsRDRmbUxPY0RzQmZONXdVX0VWZWQ2VEp3OGtTUGt6WEh4aTFFMUlEekc5enVOaGU4US1vWUMtd1pnVU5WY2NYMUVLa0pWUU1wZ1VvM0JiQjY5X0xKNzIwYzVkbVBaY1FVcGRaUkpKWnR5WTd3R29XT3ppaDc0UU0?oc=5",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxOQzM3UGFweVpsRDRmbUxPY0RzQmZONXdVX0VWZWQ2VEp3OGtTUGt6WEh4aTFFMUlEekc5enVOaGU4US1vWUMtd1pnVU5WY2NYMUVLa0pWUU1wZ1VvM0JiQjY5X0xKNzIwYzVkbVBaY1FVcGRaUkpKWnR5WTd3R29XT3ppaDc0UU0?oc=5\" target=\"_blank\">How Hackers Are Stealing Your Deepest Secret",
-    "source": "Google News AI",
-    "time": "2026-12-16T10:02:31Z"
-  },
-  {
     "title": "How Deutsche Telekom turns conversation into connection",
     "link": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
     "summary": "<p>Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.</p>",
@@ -194,19 +208,5 @@
     "summary": "<p>Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.</p>",
     "source": "OpenAI",
     "time": "2026-12-16T00:00:00Z"
-  },
-  {
-    "title": "Dynamic Weird Machine Programming",
-    "link": "https://openai.com/index/dynamic-weird-machine-programming",
-    "summary": "<p>OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.</p>",
-    "source": "OpenAI",
-    "time": "2026-12-15T18:00:00Z"
-  },
-  {
-    "title": "A more helpful creative agent in Google Flow",
-    "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
-    "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/GoogleFlowAgent_BlogHero_FINAL_.max-600x600.format-webp.webp\">Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
-    "source": "Google AI",
-    "time": "2026-12-15T18:00:00Z"
   }
 ]
